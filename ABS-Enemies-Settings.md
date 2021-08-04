@@ -21,7 +21,7 @@
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<shatterEffect:Z>` | Is play sprite shatter effect when enemy is die? | | 1
+| `<shatterEffect:Z>` | Is play sprite shatter effect when enemy is die? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_Shatter.gif) | | 1
 | `<eraseOnDead:Z>` | Erase Event when enemy is die? Only if NOT HAVE deadSwitch | | 1
 | `<deadSwitch:S>` | Will turn ON this self.switch when enemy is die | A, B, C, D | -
 
@@ -29,7 +29,7 @@
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<UIInfo:Z>` | Is show portrait UI when enemy is under cursor? | | 1
+| `<UIInfo:Z>` | Is show portrait UI when enemy is under cursor? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_UIInfo.png) | | 1
 | `<faceName:S>` | image name for portrait UI | image name from img\faces  | -
 | `<faceIndex:X>` | face index on face image for portrait UI |   | 0
 
@@ -38,7 +38,7 @@
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<hitAnimationId:X>` | hit animation on character when enemy attacks | Animation ID | 1
+| `<hitAnimationId:X>` | hit animation on character when enemy attacks ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_hitAnimation.gif) | Animation ID | 1
 
 
 ### Moving Group
