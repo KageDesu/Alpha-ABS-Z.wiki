@@ -1,5 +1,59 @@
 ⚠️ Information actual for version 0.1 and above
 
+# ABS Parameters Table  
+
+```js
+// X - Number value
+// Z - Only 1 or 0 value (True = 1, False = 0)
+// S - Text value
+// A - Script action
+```
+
+### Main Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<viewRadius:X>` | on how many map cells sees enemy | map cells count | 5
+| `<returnRadius:X>` | how far can the enemy move away from the place where the battle begins | map cells count | 12
+| `<onDeath:A>` | script action, called when enemy is die | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+
+### Map Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<shatterEffect:Z>` | Is play sprite shatter effect when enemy is die? | | 1
+| `<eraseOnDead:Z>` | Erase Event when enemy is die? Only if NOT HAVE deadSwitch | | 1
+| `<deadSwitch:S>` | Will turn ON this self.switch when enemy is die | A, B, C, D | -
+
+### Visual Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<UIInfo:Z>` | Is show portrait UI when enemy is under cursor? | | 1
+| `<faceName:S>` | image name for portrait UI | image name from img\faces  | -
+| `<faceIndex:X>` | face index on face image for portrait UI |   | 0
+
+
+### Animation Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<hitAnimationId:X>` | hit animation on character when enemy attacks | Animation ID | 1
+
+
+### Moving Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<approachMoveData:X, X, X>` | Enemy approach settings (in battle) | Start range , Frequency, Speed | 3, 5, 4
+| `<inBattleMoveData:X, X, X, Z>` | In battle moving settings | Min Dist to target, Frequency, Speed, Is Can make random move? | 1, 3, 3, 0
+
+
+### Other Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+
 # How configurate Enemy  
 
 ## Database
@@ -36,7 +90,3 @@ _Example:_
 ```
 
 ***
-
-
-# ABS Parameters Table  
-
