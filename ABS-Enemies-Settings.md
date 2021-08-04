@@ -9,7 +9,7 @@
 
 Puts ABS parameters in enemy **Note** section in `<ABS>` and `</ABS>` block  
 
-PIC_AEP_Database
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_Database.png)
 
 _Example:_
 ```js
@@ -26,7 +26,7 @@ You can write ABS parameters directly in event for create unique enemy instances
 
 Puts ABS parameters separated, each in `<>` as comments in Enemy Event page (below `<ABS:X>`)  
 
-PIC_AEP_Event
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_Event.png)
 
 _Example:_
 ```js
