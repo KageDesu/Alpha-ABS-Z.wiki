@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.1 and above
+⚠️ Information actual for version 0.2 and above
 
 # ABS Parameters Table  
 
@@ -88,5 +88,14 @@ _Example:_
 <shatterEffect:0>
 <hitAnimationId:136>
 ```
+
+## Plugin Command  
+
+⚠️ Available only for RPG Maker MZ
+
+1) Add `<ABS:X>` comment (see [How add enemy on map](https://github.com/KageDesu/Alpha-ABS-Z/wiki/How-add-enemies-on-map#1-add-enemy-on-map-via-event))
+2) Add plugin command `ABS Enemy Configurate` and setup enemy  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_PluginCommand.png)
 
 ***
