@@ -45,14 +45,15 @@ reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `z:X` | Z (height) parameter uses by Projectile skills. If **2 or less** skill will hit characters with `below character` priority. **If 3** - will hit characters with `same as character` priority. **If 4** - will hit `above character` priority | 1,2,3,4 | 3
-| `selectZone:Z` | if 1 - player can select skill damage zone on map ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Selector.gif) and `range` should be > 0 | - | 0
+| `selectZone:Z` | If 1 - player can select skill damage zone on map ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Selector.gif) and `range` should be > 0 | - | 0
 | `selectorColor:S` | Select zone color for this skill | HEX color | #bf9324
 | `selectorImg:S` | Select zone image for this skill ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_RadiusSelectImage(Selector).png). _If empty, used default RadiusSelect.png from img\AABS folder_ | filename from Pictures folder | -
 | `selectorOpacity:X` | Select zone image opacity level | 0 - 255 | 220
 | `skillImg:S` | Image for projectiles skills ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImage.png). File naming rules see below.  | file name from Pictures folder | -
-| `hitOffset:X` | hit box size for projectile skill image | in pixels | 28
-| `hitAnimationId:X` | extra skill hit animation on map, if > 0 replace `Animation` from Database ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HitAnimationDBReplace.png). Use this if you want that skill have different animation on map and in default battle | Animation ID | 0
-| `animationOnMap:Z` | if 1 - animation will playing **always on map**, if 0 - depends on skill target (map or character) | - | 0
+| `hitOffset:X` | Hit box size for projectile skill image | in pixels | 28
+| `hitAnimationId:X` | Extra skill hit animation on map, if > 0 replace `Animation` from Database ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HitAnimationDBReplace.png). Use this if you want that skill have different animation on map and in default battle | Animation ID | 0
+| `noContact:Z` | For projectile skills. if 1 - skill executed always (like when range is out) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_1.gif), if 0 - only when reach target (point) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_0.gif) | - | 0
+| `animationOnMap:Z` | If 1 - animation will playing **always on map**, if 0 - depends on skill target (map or character) | - | 0
 | `noPassRegions:X,X,...` | **Not pass** map `regions ID` (separated by comma) for this skill | 1-255 | -
 | `noPassTerrains:X,X,...` | **Not pass** map `terrain tags` (separated by comma) for this skill | 0-7 | -
 
