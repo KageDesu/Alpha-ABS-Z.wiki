@@ -35,3 +35,38 @@ Examples of `reloadTime`:
 reloadTime: 4 \\ 4 seconds reload after skill using
 reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result in seconds)
 ```
+
+### Map Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `z:X` | Z (height) parameter uses by Projectile skills. If **2 or less** skill will hit characters with `below character` priority. **If 3** - will hit characters with `same as character` priority. **If 4** - will hit `above character` priority | 1,2,3,4 | 3
+| `selectZone:Z` | if 1 - player can select skill damage zone on map ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Selector.gif) and `range` should be > 0 | - | 0
+| `skillImg:S` | Image for projectiles skills ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImage.png). File naming rules see below.  | file name from Pictures folder | -
+| `hitOffset:X` | hit box size for projectile skill image | in pixels | 28
+
+
+#### Projectile skill image filename rule
+
+Example: `firebullet(3,5).png`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImageFilename.png)
+
+> 3 - frame count  
+> 5 - frame change speed
+
+Usage:
+```js
+<ABS>
+...
+skillImg:firebullet(3,5)
+</ABS>
+```
+
+### Animation Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `opponentsEffect:Z` | if 1 - skill effect can be applied on enemies | - | 1
+
+### Other Group
