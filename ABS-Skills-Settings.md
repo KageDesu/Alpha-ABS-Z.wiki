@@ -36,6 +36,9 @@ reloadTime: 4 \\ 4 seconds reload after skill using
 reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result in seconds)
 ```
 
+***
+
+
 ### Map Group
 
 | Parameter | Description | Values | Default
@@ -63,10 +66,30 @@ skillImg:firebullet(3,5)
 </ABS>
 ```
 
+***
+
+
 ### Animation Group
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `opponentsEffect:Z` | if 1 - skill effect can be applied on enemies | - | 1
+| `animaXAction:S` | [AnimaX](https://kdworkshop.net/plugins/animax/) plugin action for character when use skill, for more info read [this](https://github.com/KageDesu/Alpha-ABS/wiki/AnimaX---ABS-Animation-System#create-custom-actions-for-skills) | Action Name | -
+| `actionStartDelay:X` | From 0 to 60 (max). Delay after skill animation `animaXAction` starts and before skill executed | in frames (60 = 1 second) | 0
+
+Example `actionStartDelay:0`  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_AnimaXDelay_Without.gif)
+
+Example `actionStartDelay:30`  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_AnimaXDelay_With.gif)
+
+***
 
 ### Other Group
+
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `hideOutsideABS:Z` | if 1 - skill will be hided in default battle system, only can be used on map in ABS mode | - | 0
+
+
