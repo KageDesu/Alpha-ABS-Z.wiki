@@ -47,6 +47,41 @@ equipped another weapon by Traits: Attack -> Attack Skill
 
 ## Skills Examples
 
+**Melee attack**
+
+Skill 309 in Demo Project  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_Melee.gif)
+
+**Character direction projectile**
+
+Skill 301 in Demo Project
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_DirProj.gif)
+
+**AOE around character**
+
+Skill 303 in Demo Project
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_InstAroundUser.gif)
+
+**AOE with area selection**
+
+Skill 302 in Demo Project
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_InstSelectZone.gif)
+
+**Projectile exact in point (cursor)**
+
+Skill 305 in Demo Project
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_ProjInPoint.gif)
+
+**Projectile in point (cursor) direction**
+
+Skill 306 in Demo Project
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Ex_ProjToPointDir.gif)
 
 
 ## How setup ABS Skill
