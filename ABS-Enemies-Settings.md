@@ -1,5 +1,7 @@
 ⚠️ Information actual for version 0.2 and above
 
+If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
+
 # ABS Parameters Table  
 
 ```js
