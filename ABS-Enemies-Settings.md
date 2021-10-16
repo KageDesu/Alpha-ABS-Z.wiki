@@ -57,6 +57,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
+| `<onSeeTarget: A>` | script action, called when enemy is see target and start's fight. Example `<onSeeTarget:ba_1>` ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABZ_OnSeeTargetSA.gif)| [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 
 # How configurate Enemy  
 
