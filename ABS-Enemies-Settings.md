@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.2 and above
+⚠️ Information actual for version 0.3 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -18,6 +18,8 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<viewRadius:X>` | on how many map cells sees enemy | map cells count | 5
 | `<returnRadius:X>` | how far can the enemy move away from the place where the battle begins | map cells count | 12
 | `<onDeath:A>` | script action, called when enemy is die | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `<noPassVisionRegions:X,...>` | regions ID through which this enemy will not see ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_VisionRestrictionForEnemies.png) | region ID's separated by comma | -
+| `<noPassVisionTerrains:X,...>` | terraing TAGS through which this enemy will not see | terrains Tag's separated by comma (1-7) | -
 
 ### Map Group
 
