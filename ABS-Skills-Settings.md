@@ -47,7 +47,7 @@ reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result
 | `z:X` | Z (height) parameter uses by Projectile skills. If **2 or less** skill will hit characters with `below character` priority. **If 3** - will hit characters with `same as character` priority. **If 4** - will hit `above character` priority | 1,2,3,4 | 3
 | `selectZone:Z` | If 1 - player can select skill damage zone on map ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_Selector.gif) and `range` should be > 0 | - | 0
 | `selectorColor:S` | Select zone color for this skill | HEX color | #bf9324
-| `selectorImg:S` | Select zone image for this skill ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_RadiusSelectImage(Selector).png). _Can be empty, then will be colored (selectorColor) square_ | filename from Pictures folder | -
+| `selectorImg:S` | Select zone image for this skill ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_RadiusSelectImage(Selector).png). _Can be empty, then will be colored (selectorColor) square_ ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_NoSelectorImage.png) | filename from Pictures folder | -
 | `selectorOpacity:X` | Select zone image opacity level | 0 - 255 | 220
 | `skillImg:S` | Image for projectiles skills ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImage.png). File naming rules see below.  | file name from Pictures folder | -
 | `hitOffset:X` | Hit box size for projectile skill image | in pixels | 28
