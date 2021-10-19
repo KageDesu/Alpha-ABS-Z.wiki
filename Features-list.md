@@ -12,6 +12,7 @@ This is list some features that I plan to implement in plugin in future.
 | Effseker animation for projectiles | ❌ |
 | Extended Item's PopUp | ❌ |
 | Visual Item's Drop | ❌ |
+| _Will be more ..._ | - |
 
 ***
 
