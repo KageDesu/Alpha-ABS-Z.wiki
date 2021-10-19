@@ -58,6 +58,9 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `<onSeeTarget: A>` | script action, called when enemy is see target and start's fight. Example `<onSeeTarget:ba_1>` ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABZ_OnSeeTargetSA.gif)| [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `<expVar: X>` | For killing this enemy, experience will be given from this variable _(0 - from database EXP enemy parameter)_ | Variable ID | 0
+| `<autoExp: Z>` | If 1 - player will receive exp automatically after kill this enemy. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABZ_AutoExp.gif) |  | 1
+
 
 # How configurate Enemy  
 
