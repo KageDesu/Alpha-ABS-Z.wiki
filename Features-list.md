@@ -1,1 +1,52 @@
-⚠️ PAGE IN DEVELOPMENT
+⚠️ Information actual for version 0.3 and above  
+⚠️ Page is not complete...
+
+This is list some features that I plan to implement in plugin in future.
+
+### New features
+
+| Name | Available now |
+| --- | --- |
+| [Alpha NET Z](https://kdworkshop.net/plugins/alpha-net-z/) support | ❌ |
+| Enemy hearing system | ❌ |
+| Effseker animation for projectiles | ❌ |
+| Extended Item's PopUp | ❌ |
+| Visual Item's Drop | ❌ |
+
+***
+
+
+### Features from [Alpha ABS]()
+
+| Name | Available now | Will be with future updates | Extra info |
+| --- | --- | --- | --- |
+| Mini HP bars | ✔️ | - | New wiki page in development... |
+| Custom Fonts | ✔️ | - | - |
+| Custom UI Buttons | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/UI-Buttons-JSON-Configuration) |
+| Map Inventory | _(in progress)_ | ✔️ | Optional. Will be added support of standalone [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) plugin |
+| Skill descriptions | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Skill-Information-Window-JSON-Configuration)
+| Visual Equipment | ❌ | ❌ | Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
+| Hints for Events | ❌ | ❔  | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Hints-for-Events) |
+| Mini message for Events | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Events-Mini-Messages) |
+| Custom Damage PopUp's | ✔️ | - | New wiki page in development... |
+| Fog of War | ❌ | ✔️ | Optional. [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Fog-of-War-on-Map). Will be as separate plugin support... |
+| Full Gamepad support | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad) |
+| Second Battle System | ✔️ | - | In Alpha ABS Z you can start default battle in any time |
+| Enemy Vision | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) |
+| Enemies Editor | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemies-Editor) |
+| Extra Target Info | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Extra-Target-Event-Info) |
+| Map Skill Window | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Skills-Window) |
+| Map Status Window | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Status-Window) |
+| Links in Messages | ✔️ | - | Optional. Available as [standalone plugin](https://kdworkshop.net/plugins/help-in-messages/) support |
+| Absorb Barriers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) |
+| AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
+| Blood Splatter Effect (Low HP) | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
+| Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
+| Defense Towers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) |
+| Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
+
+
+
+***
+
+
