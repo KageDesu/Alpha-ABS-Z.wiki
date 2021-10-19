@@ -9,6 +9,7 @@ Download last Private Beta Demo project from my [Patreon page](https://www.patre
 
 Copy next files and folders from `Demo Project` to your project:
 - 📁folder img\Alpha
+- 📁folder fonts\
 - 📁folder img\charactersAA _(optional)_
 - js\plugins\Alpha_@Core.js
 - js\plugins\Alpha_ABSZ.js
