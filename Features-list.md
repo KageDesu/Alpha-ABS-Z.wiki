@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above  
+⚠️ Information actual for version 0.4 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -7,7 +7,7 @@ This is list some features that I plan to implement in plugin in future.
 
 | Name | Available now |
 | --- | --- |
-| [Alpha NET Z](https://kdworkshop.net/plugins/alpha-net-z/) support | ❌ |
+| [Alpha NET Z](https://kdworkshop.net/plugins/alpha-net-z/) support | ✔️ |
 | Enemy hearing system | ❌ |
 | Effseker animation for projectiles | ❌ |
 | Extended Item's PopUp | ❌ |
@@ -24,13 +24,13 @@ This is list some features that I plan to implement in plugin in future.
 | Mini HP bars | ✔️ | - | New wiki page in development... |
 | Custom Fonts | ✔️ | - | - |
 | Custom UI Buttons | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/UI-Buttons-JSON-Configuration) |
-| Map Inventory | _(in progress)_ | ✔️ | Optional. Will be added support of standalone [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) plugin |
+| Map Inventory | ✔️ | ✔️ | Optional. Will be added support of standalone [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) plugin |
 | Skill descriptions | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Skill-Information-Window-JSON-Configuration)
 | Visual Equipment | ❌ | ❌ | Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Hints for Events | ❌ | ❔  | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Hints-for-Events) |
 | Mini message for Events | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Events-Mini-Messages) |
 | Custom Damage PopUp's | ✔️ | - | New wiki page in development... |
-| Fog of War | ❌ | ✔️ | Optional. [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Fog-of-War-on-Map). Will be as separate plugin support... |
+| Fog of War | ✔️ | ✔️ | Optional. Standalone [Fog Of War plugin](https://kdworkshop.net/plugins/fog-of-war/) support |
 | Full Gamepad support | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad) |
 | Second Battle System | ✔️ | - | In Alpha ABS Z you can start default battle in any time |
 | Enemy Vision | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) |
