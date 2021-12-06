@@ -26,7 +26,7 @@
 
 **What about multiplayer plugin?**
 
-- Alpha ABS Z will be compatible with Alpha NET Z  _(more info later)_  
+- Since Beta 0.4 you can use Alpha ABS Z with Alpha NET Z
 
 **Is plugin free?**
 
