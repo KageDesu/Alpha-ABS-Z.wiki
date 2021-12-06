@@ -31,6 +31,7 @@ Create another page in Event for selected self.switch and when enemy is died, se
 
 ***
 
-How configurate ABS enemies (about ABS Parameters) you can read [here](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Enemies-Settings).
+How configurate ABS enemies (about ABS Parameters) you can read [here](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Enemies-Settings).  
 
+See also [Extended Hit Boxes](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Hit-Boxes)
 
