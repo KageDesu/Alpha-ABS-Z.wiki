@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above
+⚠️ Information actual for version 0.4 and above
 
 In Alpha ABS Z Events have extra commands (via comments) for special behaviour or interactions.
 
