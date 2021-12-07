@@ -15,3 +15,5 @@ Since version 0.4 Alpha ABS Z can works with [Alpha NET Z](https://kdworkshop.ne
 >`<deadSwitch:S`  
 >`<eraseOnDead:Z>`    
 >`<shatterEffect:Z>`     
+
+⚠️ All automatic synchronization works only for players on same map  
