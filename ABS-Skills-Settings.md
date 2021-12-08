@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above
+⚠️ Information actual for version 0.4 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -56,6 +56,11 @@ reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result
 | `animationOnMap:Z` | If 1 - animation will playing **always on map**, if 0 - depends on skill target (map or character) | - | 0
 | `noPassRegions:X,X,...` | **Not pass** map `regions ID` (separated by comma) for this skill | 1-255 | -
 | `noPassTerrains:X,X,...` | **Not pass** map `terrain tags` (separated by comma) for this skill | 0-7 | -
+| `weaponMotion:Z` | Is should play [weapon motion](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions) when use? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/ABSZ_WeapMotion.gif) | - | 0
+| `weaponMotionType:X` | Weapon motion type ID, see [Weapon Motions](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions). 0 - weapon in hands. Works only with `weaponMotion:1` | ID | 0
+| `animaXPriority:X` | See [Weapon Motions](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions). 1 - priority. 0 - not priority. 2 - both animations | 0, 1, 2 | 1
+
+
 
 #### Projectile skill image filename rule
 
