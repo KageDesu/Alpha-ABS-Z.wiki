@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above
+⚠️ Information actual for version 0.5 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -29,6 +29,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<eraseOnDead:Z>` | Erase Event when enemy is die? Only if NOT HAVE deadSwitch | | 1
 | `<deadSwitch:S>` | Will turn ON this self.switch when enemy is die | A, B, C, D | -
 | `<weaponMotionType:X>` | [Weapon Motion Type](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions) for skills with Weapon Motions. 0 - nothing ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/ABSZ_WeapMotionForEnemies.gif)| - | 0
+| `<lootDropOnDeath:Z>` | Auto Loot (from Database `Drop Items` and `Gold`) Drop on Death (require [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) plugin) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDrop.gif) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDropItems.png) | | 1
 
 ### Visual Group
 
