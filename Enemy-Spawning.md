@@ -34,31 +34,59 @@ Example:
 ```csharp
 uAPI.spawnEnemy(1, 10, 20); // Spawn Enemy Event with ID 1 on 10, 20 (map coordinates)
 uAPI.spawnEnemy(4, 50); // Spawn Enemy Event with ID 4 in Region 50 (any free random map cell)
-uAPI.spawnEnemy(10, [50, 60, 80]); // ... spawn in one of regions 50 or 60 or 80
+uAPI.spawnEnemy([1, 2, 3], [50, 60, 80]); // Spawn Enemy Event with ID 1 or 2 or 3, in one of regions 50 or 60 or 80
 uAPI.spawnEnemy("400|V", 100); // Spawn Enemy Event with ID from variable 400 in Region 100
 ```
 
 ⚠️ If the map cell is not valid (not passable), the enemy will not be spawned  
 ⚠️ If in the whole region not any valid map cell, the enemy will not be spawned
 
-spawnEnemyForced
+`uAPI.spawnEnemyForced(ID, X, Y)`  
+`uAPI.spawnEnemyForced(ID, RegionID)`  
+Same, but without any map cell check, so enemy will be spawned anyway (even on not passable map cell)  
 
+---
+
+`uAPI.spawnEnemyAround(ID, X, Y, RADIUS);` - spawn enemy around X,Y point (withing RADIUS)   
+> `ID, X, Y, RADIUS` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
+
+Example:
+```csharp
+uAPI.spawnEnemyAround(1, 10, 20, 2); // Spawn Enemy Event with ID 1 around map cell [10, 20] within radius 2 (in map cells)  
+```
+
+`uAPI.spawnEnemyAroundForced(ID, X, Y, RADIUS);` - same, but without any map cell check  
+
+`uAPI.spawnEnemyNearPlayer(ID, DIST);` - spawn enemy around player within DIST (maximum distance)  
+> `ID, DIST` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
+
+---
+
+Methods, that can help you control spawning process:  
 `uAPI.getLastSpawnedEnemy();` - return last spawned Enemy _(Game_Event object)_ or null  
 `uAPI.isEnemyBeenSpawned();` - **returns true if enemy been spawned** after last spawn script called  
 
-spawnEnemyAround
-spawnEnemyAroundForced
-
-spawnEnemyNearPlayer
 
 ## Spawn Event (Spawn Point)
 
-
+In development...
 
 ## Map Encounters (Auto Spawn)
 
+In development...
+
 ## Restricted Spawn Zones
 
+You can create special event for blocking enemy spawning in certains map zones.  
+Add **comment** to event page `disableSpawn:X`, where X - radius in map cells around this event. 
+ 
+![](https://github.com/KageDesu/TestRepo/raw/master/2019-10-10_16-08-46.png)
+
+In this radius around event, **enemies will not be able to spawn** (if you call any spawn plugin command, except forced ones)    
+
+You can create many events or using **different event pages for activate or deactivate** this effect  
+
+⚠️ For deactivate, just change event page to any page without `disableSpawn` comment  
 
 
 
