@@ -21,6 +21,25 @@ For using Spawning system you should set **Spawn Map ID** first in Plugin Parame
 
 ## Spawn Script Calls (Manual)
 
+For spawning Enemies use script calls:
+
+`uAPI.spawnEnemy(ID, X, Y)`
+`uAPI.spawnEnemy(ID, RegionID)`
+
+Where:
+`ID` - event ID on template map **Spawn Map ID**  
+`ID, X, Y, RegionID` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
+
+Example:
+```csharp
+uAPI.spawnEnemy(1, 10, 20); // Spawn Enemy Event with ID 1 on 10, 20 (map coordinates)
+uAPI.spawnEnemy(4, 50); // Spawn Enemy Event with ID 4 in Region 50 (any free random map cell)
+uAPI.spawnEnemy(10, [50, 60, 80]); // ... spawn in one of regions 50 or 60 or 80
+uAPI.spawnEnemy("400|V", 100); // Spawn Enemy Event with ID from variable 400 in Region 100
+```
+
+⚠️ If the map cell is not valid (not passable), the enemy will not be spawned
+⚠️ If in the whole region not any valid map cell, the enemy will not be spawned
 
 
 ## Spawn Event (Spawn Point)
