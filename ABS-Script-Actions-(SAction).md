@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.2 and above
+⚠️ Information actual for version 0.5 and above
 
 ABS Script Actions (SActions) - it's shorcuts for some script calls, used in ABS paramters for create extra behaviour and actions.
 
@@ -28,6 +28,7 @@ You can find examples in Demo Project, see map `SActions`
 | Character Effect: Shatter | ef_shatter_DX_DY, ef_shake_DX_DY_EVID | ef_shatter_4_4, ef_shatter_4_4_2 (2 - Event ID on map)
 | Play SE sound | se_NAME, se_NAME_VOLUME_PITCH | se_Bell1, se_Bell1_90_100
 | Play Balloon Icon | ba_NUMBER, ba_NUMBER_EVID | ba_1, ba_1_4 (4 - Event ID on map)
+| Execute [Global Skill](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Global-Skills)| es_OWNER_TEAM_SKILL, es_OWNER_TEAM_SKILL_X_Y | es_0_-1_303, es_0_0_304_10_20 (10, 20 - X,Y on Map)
 
 
 
