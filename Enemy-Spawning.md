@@ -38,16 +38,18 @@ uAPI.spawnEnemy(10, [50, 60, 80]); // ... spawn in one of regions 50 or 60 or 80
 uAPI.spawnEnemy("400|V", 100); // Spawn Enemy Event with ID from variable 400 in Region 100
 ```
 
-⚠️ If the map cell is not valid (not passable), the enemy will not be spawned
+⚠️ If the map cell is not valid (not passable), the enemy will not be spawned  
 ⚠️ If in the whole region not any valid map cell, the enemy will not be spawned
 
-
+spawnEnemyForced
 
 `uAPI.getLastSpawnedEnemy();` - return last spawned Enemy _(Game_Event object)_ or null  
 `uAPI.isEnemyBeenSpawned();` - **returns true if enemy been spawned** after last spawn script called  
 
+spawnEnemyAround
+spawnEnemyAroundForced
 
-
+spawnEnemyNearPlayer
 
 ## Spawn Event (Spawn Point)
 
