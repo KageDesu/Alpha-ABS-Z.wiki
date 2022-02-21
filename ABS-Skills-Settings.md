@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above
+⚠️ Information actual for version 0.5 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -104,5 +104,6 @@ Example `actionStartDelay:30`
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `hideOutsideABS:Z` | if 1 - skill will be hided in default battle system, only can be used on map in ABS mode | - | 0
-
+| `onHit:A` | Script called when skill hit target | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `onStart:A` | Script called when skill executed | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 
