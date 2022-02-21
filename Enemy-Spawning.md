@@ -8,13 +8,13 @@ For using Spawning system you should set **Spawn Map ID** first in Plugin Parame
 
 1. Create a map where you will store the ABS enemies (templates) for spawning
 
-**PIC**
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_SpawnMap.png)
 
 2. Add configurated ABS enemies on this map
 
 3. Set Map ID to `Spawn Map ID` plugin parameter
 
-**PIC**
+![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_SpawnPP.png)
 
 4. Now you can use Spawning system
 
