@@ -23,12 +23,12 @@ For using Spawning system you should set **Spawn Map ID** first in Plugin Parame
 
 For spawning Enemies use script calls:
 
-`uAPI.spawnEnemy(ID, X, Y)`
+`uAPI.spawnEnemy(ID, X, Y)`  
 `uAPI.spawnEnemy(ID, RegionID)`
 
 Where:
-`ID` - event ID on template map **Spawn Map ID**  
-`ID, X, Y, RegionID` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
+> `ID` - event ID on template map **Spawn Map ID**  
+> `ID, X, Y, RegionID` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
 
 Example:
 ```csharp
@@ -40,6 +40,13 @@ uAPI.spawnEnemy("400|V", 100); // Spawn Enemy Event with ID from variable 400 in
 
 ⚠️ If the map cell is not valid (not passable), the enemy will not be spawned
 ⚠️ If in the whole region not any valid map cell, the enemy will not be spawned
+
+
+
+`uAPI.getLastSpawnedEnemy();` - return last spawned Enemy _(Game_Event object)_ or null  
+`uAPI.isEnemyBeenSpawned();` - **returns true if enemy been spawned** after last spawn script called  
+
+
 
 
 ## Spawn Event (Spawn Point)
