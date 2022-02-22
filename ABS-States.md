@@ -1,7 +1,5 @@
 ⚠️ Information actual for version 0.5 and above
 
-## States and Buffs Rules
-
 ## Buffs and Debuffs
 
 ![AABSZ_BuffsSeconds](https://user-images.githubusercontent.com/17162746/155199354-b40e8e5a-895c-4abb-8480-43b32e2f496f.png)
