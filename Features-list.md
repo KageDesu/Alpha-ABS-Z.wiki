@@ -10,8 +10,8 @@ This is list some features that I plan to implement in plugin in future.
 | [Alpha NET Z](https://kdworkshop.net/plugins/alpha-net-z/) support | ✔️ |
 | Enemy hearing system | ❌ |
 | Effseker animation for projectiles | ❌ |
-| Extended Item's PopUp | ✔️ |
-| Visual Item's Drop | ✔️ |
+| Extended Item's PopUp | ✔️ Check [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) |
+| Visual Item's Drop | ✔️ Check [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) |
 | _Will be more ..._ | - |
 
 ***
