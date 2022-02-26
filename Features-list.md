@@ -10,8 +10,8 @@ This is list some features that I plan to implement in plugin in future.
 | [Alpha NET Z](https://kdworkshop.net/plugins/alpha-net-z/) support | ✔️ |
 | Enemy hearing system | ❌ |
 | Effseker animation for projectiles | ❌ |
-| Extended Item's PopUp | ❌ |
-| Visual Item's Drop | ❌ |
+| Extended Item's PopUp | ✔️ |
+| Visual Item's Drop | ✔️ |
 | _Will be more ..._ | - |
 
 ***
@@ -45,7 +45,7 @@ This is list some features that I plan to implement in plugin in future.
 | Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
 | Defense Towers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) |
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
-| Enemy Spawning | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
+| Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
 | Landmines and Traps | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) |
 | Map Encounters | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters) |
 | Motion System (1 and 2) | ❌ | ❌ | Deprecated. Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
