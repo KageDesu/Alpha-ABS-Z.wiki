@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above  
+⚠️ Information actual for version 0.5 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
