@@ -11,13 +11,11 @@ Copy next files and folders from `Demo Project` to your project:
 - 📁folder img\Alpha
 - 📁folder fonts\
 - 📁folder img\charactersAA _(optional)_
-- js\plugins\Alpha_@Core.js
 - js\plugins\Alpha_ABSZ.js
 - js\plugins\PKD_AnimaX_MZ.js _(optional)_
 
 _Optional files and folder - it's relative to [PKD AnimaX](https://kdworkshop.net/plugins/animax/) plugin, if you not need this plugin, not copy_
 
 In Plugin Manager:
-1) Alpha_@Core
 2) PKD_AnimaX_MZ _(optional)_
 3) Alpha_ABSZ
