@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.5 and above
+⚠️ Information actual for version 0.6 and above
 
 If Script Call supports **Extended Values** that means you can use not just number, but special shortcuts
 
@@ -23,5 +23,9 @@ someExampleMethod(1); // - just passing nubmer 1 to method
 someExampleMethod([1,2]); // - passing 1 or 2 to method (every call is random value), replaced by [1,2].sample()
 someExampleMethod("20|V"); // - passing value from Game Variable with ID 20, replaced by ($gameVariables.value(20))
 someExampleMethod([2, "20|V"]); // - passing 2 or value from variable (combined)  
+
+someExampleMethod("1"); // -same as someExampleMethod(1); (converted to number)
+someExampleMethod("1,2"); // - same as someExampleMethod([1,2]) (converted to array)
+someExampleMethod("[1,2]"); // - also same as someExampleMethod([1,2]) (converted to array)
 
 ```
