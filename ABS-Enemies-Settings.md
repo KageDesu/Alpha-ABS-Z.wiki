@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.5 and above
+⚠️ Information actual for version 0.6 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -38,7 +38,8 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<UIInfo:Z>` | Is show portrait UI when enemy is under cursor? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_UIInfo.png) | | 1
 | `<faceName:S>` | image name for portrait UI | image name from img\faces  | -
 | `<faceIndex:X>` | face index on face image for portrait UI |   | 0
-
+| `<miniHpGaugeStyle:S>` | Enemy map HP gauge style | Style ID defined in Plugin Parameter ![2022-04-09_18-36-06](https://user-images.githubusercontent.com/17162746/162580916-3c71022a-3b25-4c01-9f42-a833b0f6070a.png) | -
+| `<miniHPGaugeOffset:X, X>` | Map HP gauge extra offset | in pixels | 0, 0
 
 ### Animation Group
 
@@ -53,6 +54,8 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | --- | --- | --- | --- |
 | `<approachMoveData:X, X, X>` | Enemy approach settings (in battle) | Start range , Frequency, Speed | 3, 5, 4
 | `<inBattleMoveData:X, X, X, Z>` | In battle moving settings | Min Dist to target, Frequency, Speed, Is Can make random move? | 1, 3, 3, 0
+| `<noMoveInBattle:Z>` | If 1 - enemy can't moving during battle (always stay still during battle) |  | 0
+| `<noApproach:Z>` | If 1 - enemy can't approach target during battle (will moving only as Event moving type configurated) |  | 0
 
 
 ### Other Group
@@ -64,6 +67,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<autoExp: Z>` | If 1 - player will receive exp automatically after kill this enemy. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABZ_AutoExp.gif) |  | 1
 | `<onHit: A>` | Script action, called when enemy get hitted (get health damage > 0) | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<teamId: X>` | Enemies with different team ID's will fight each other. **Player party Team Id always is 0** ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_TeamId.gif) | | 1
+| `<onDeathVar: X>` | +1 to this variable if this enemy is die (0 - no any variable, no count) | Variable ID | 0
 
 # How configurate Enemy  
 
