@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above  
+⚠️ Information actual for version 0.6 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -15,6 +15,7 @@
 * uAPI.editUI(); _- starts UI editor scene_
 * uAPI.showUI();
 * uAPI.hideUI();
+* uAPI.resetUserUISettings(); - _reset all UI settings (changed via Editor or Script calls) to defaults (from Plugin Parameters)_  
 
 ### Skill Panel
 
