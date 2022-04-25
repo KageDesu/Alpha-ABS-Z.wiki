@@ -5,7 +5,7 @@
 
 Download last Private Beta Demo project from my [Patreon page](https://www.patreon.com/KageDesu)
 
-_If you bought plugin from my Ko-Fi shop, you will find link to Demo Project in archive_
+_If you bought plugin from my Ko-Fi shop or Boosty, you will find link to Demo Project in archive_
 
 ### Install plugin   
 
