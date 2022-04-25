@@ -106,4 +106,5 @@ Example `actionStartDelay:30`
 | `hideOutsideABS:Z` | if 1 - skill will be hided in default battle system, only can be used on map in ABS mode | - | 0
 | `onHit:A` | Script called when skill hit target | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `onStart:A` | Script called when skill executed | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `ssImg:S` | Image that will be using istead icon in Skill Slot ![AABSZ_ssimg_short](https://user-images.githubusercontent.com/17162746/165171270-2e28739d-8372-461e-aec3-5f854ce27d73.png) | image name from 📁 img/Alpha/ | -
 
