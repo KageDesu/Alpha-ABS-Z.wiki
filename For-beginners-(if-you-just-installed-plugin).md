@@ -41,9 +41,20 @@ What all this means and what types of ABS skills are exists in Alpha ABSZ you [c
 
 After you convert any skill to ABS one, don't forget setup your skill, [all available settings here](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills-Settings).
 
-## UI
+## States
 
 ## Plugin Parameters
+
+## UI
+
+### In-game UI Editor
+
+### Script calls
+
+### UI settings via Plugin Parameters
+
+⚠️ If you have `BASIC` version of Alpha ABS Z plugin you **CAN'T** edit UI elements settings via Plugin Parameters.
+
 
 ## Useful
 
