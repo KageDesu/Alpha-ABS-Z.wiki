@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.5 and above
+⚠️ Information actual for version 0.8 and above
 
 ## Buffs and Debuffs
 
@@ -33,6 +33,19 @@ You can define ABS parameters in Note section for ABS states like for Skills and
 
 ---
 
+## Overlays
+
+Since update 0.8 you can use State **[SV] Overlay** animation    
+
+![stateOverlay](https://user-images.githubusercontent.com/17162746/180620349-5289c554-591a-4eed-ab3d-24472848d7c6.png)
+
+![AABSZ_StateOverlay1](https://user-images.githubusercontent.com/17162746/180620355-f2f31e06-8616-43e0-b561-4dd09ef706fb.gif)
+
+![AABSZ_StateOverlay2](https://user-images.githubusercontent.com/17162746/180620359-6045d073-b9ac-4222-9763-e5315b5f4936.gif)
+
+
+---
+
 ## ABS States parameters
 
 ```js
@@ -46,6 +59,9 @@ You can define ABS parameters in Note section for ABS states like for Skills and
 | `<onStart:A>` | action when state is recived | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onEnd:A>` | action when state gone | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onTick:A>` | action every second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `<activeSkill:X, X, X>` | execute skill on target during state | Skill ID, Rate (perform once in X second), max radius (for select targets) ![ActiveState](https://user-images.githubusercontent.com/17162746/180620533-a39f765c-d30a-461b-b3db-60abb6e0adba.png) | -
+
+⚠️ Examples for `activeSkill` you can find in Demo Project, map Active State (ID 34) 🗺️
 
 ---
 
