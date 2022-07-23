@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.6 and above
+⚠️ Information actual for version 0.8 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -6,12 +6,13 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 
 # ABS Parameters Table  
 
-```js
-// X - Number value
-// Z - Only 1 or 0 value (True = 1, False = 0)
-// S - Text value
-// A - Script action
-```
+
+> X - Number value  
+> Z - Only 1 or 0 value (True = 1, False = 0)  
+> S - Text value  
+> A - [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction))  
+> E - [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
+
 
 ### Base Group
 
@@ -29,6 +30,8 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `friendlyEffect:Z` | if 1 - skill effect can be applied on allies (for create healing, buff or friendlyfire skills) | - | 0
 | `opponentsEffect:Z` | if 1 - skill effect can be applied on enemies | - | 1
 | `reloadTime:X or S` | skill reload (cooldown) time after using. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_reloadTime.png) See examples below | Can be value in seconds or formula | 0
+| `targetLimit:E` | Max targets that skill can damage at same time. 0 - no limits. | Number [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values) | 0
+| `targetLimitType:E` | If `targetLimit` > 0, you can specify target selecting priority | 0 - random, 1 - nearest, 2 - far. [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)| 0
 
 
 Examples of `reloadTime`:
