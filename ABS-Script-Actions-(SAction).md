@@ -1,6 +1,8 @@
-⚠️ Information actual for version 0.5 and above
+⚠️ Information actual for version 0.8 and above
 
-ABS Script Actions (SActions) - it's shorcuts for some script calls, used in ABS paramters for create extra behaviour and actions.
+ABS Script Actions (SActions) - it's shorcuts for some script calls, used in ABS paramters for create extra behaviour and actions.  
+
+🥇 Since version 0.8 you can call SActions directly (in Events) using [Script calls User API](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API)  
 
 ### Usage examples
 
@@ -10,6 +12,10 @@ ABS Script Actions (SActions) - it's shorcuts for some script calls, used in ABS
 
 **Enemies ABS Parameters:**  
 `<onDeath:an_33>` - play animation 33 when enemy is die (see [ABS Enemies Settings](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Enemies-Settings))  
+
+**Script calls inside Events:**  
+`uAPI.scriptAction("ba_1", this, 100)` - play Balloon animation 1 above this Event after 100ms delay
+
 
 You can find examples in Demo Project, see map `SActions`
 
