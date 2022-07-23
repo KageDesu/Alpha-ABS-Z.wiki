@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.6 and above  
+⚠️ Information actual for version 0.8 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -9,6 +9,15 @@
 
 * uAPI.resumeABS();
 * uAPI.pauseABS();
+
+* uAPI.scriptAction(ACTION, CHAR, DELAY);
+> `ACTION` - [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API)  
+> `CHAR` - null, $gamePlayer, event object or `this` (current Event) _(OPTIONAL)_  
+> `DELAY` - delay before call in milliseconds _(OPTIONAL)_  
+
+> _Example:_ play Balloon animation 1 above this Event after 100ms delay - `uAPI.scriptAction("ba_1", this, 100);`  
+> _Example:_ turn ON self switch A for event 18 - `uAPI.scriptAction("ss_A_true_18");`  
+
 
 ### UI
 
@@ -54,5 +63,18 @@ _- get experience for enemy by his Event ID on map (only for ABS events)_
 > _Example:_ `uAPI.gainExpForEnemyDb(10, true);`
 
 ⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
+
+### Skills
+
+* uAPI.lastUsedSkill();  
+_- return last used skill database object_  
+
+* uAPI.lastSkillUser();  
+_- return last skill user, Character object (Event or Game_Player)_  
+
+* uAPI.lastUsedSkillTarget();  
+_- return last used skill target, Character object (Event or Game_Player)_  
+
+⚠️ Example (in Demo project) -> **Skill 301** uses `<onHit:ce_4>` and call this script calls via **Common Event 4**  
 
 ***
