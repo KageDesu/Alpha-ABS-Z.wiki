@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.6 and above
+⚠️ Information actual for version 0.8 and above
 
 If Script Call supports **Extended Values** that means you can use not just number, but special shortcuts
 
@@ -13,7 +13,7 @@ If Script Call supports **Extended Values** that means you can use not just numb
 > [X, Y, Z], it's same that you write [X, Y, Z].sample() (return random value from array)  
 
 
-### Usage Examples
+### Usage in Script Calls examples
 
 We have script call `someExampleMethod(value);` and note for that script call: `all arguments is [Extended Values]`  
 
@@ -29,3 +29,17 @@ someExampleMethod("1,2"); // - same as someExampleMethod([1,2]) (converted to ar
 someExampleMethod("[1,2]"); // - also same as someExampleMethod([1,2]) (converted to array)
 
 ```
+
+### Extended Values in Plugin Parameters
+
+Some plugin parameters supports extended values as well. You will see special keyword [Extended value] in parameter description.
+![extValuePP](https://user-images.githubusercontent.com/17162746/180616036-c690e8cb-7a8d-4242-9efc-5beaa07c9c53.png)
+
+⚠️ You don't need quotes when write extend value in Plugin Parameters, example:  
+![extValuePP2](https://user-images.githubusercontent.com/17162746/180616120-2483ce16-d8b4-4181-bd54-3210a931d6a3.png)
+
+### Extended Value in ABS Parameters
+Some Enemies or Skills ABS parameters support extended values as well. You will see value type `E` in parameters table.
+For example ABS skill parameter `<targetLimit:E>`
+
+⚠️ You don't need quotes when write extend value in ABS parameters, for example: `<targetLimit:2|V>` _(value will be from Variable ID 2)_  
