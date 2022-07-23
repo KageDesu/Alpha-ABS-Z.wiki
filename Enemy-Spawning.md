@@ -69,7 +69,7 @@ Methods, that can help you control spawning process:
 
 ## Spawn Event (Spawn Point)
 
-In development...
+See this page: [Spawn Points](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Spawn-Points)
 
 ## Map Encounters (Auto Spawn)
 
