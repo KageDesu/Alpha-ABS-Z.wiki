@@ -1,6 +1,6 @@
 ⚠️ Information actual for version 0.8 and above
 
-You can create and configurate spawn point that will be spawn enemies depends on onw settings  
+You can create and configurate spawn point that will be spawn enemies depends on own settings  
 
 By spawn point can be any Event (ABS enemies too)  
 
