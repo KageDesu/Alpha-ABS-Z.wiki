@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above
+⚠️ Information actual for version 0.7.5 and above
 
 ## Buffs and Debuffs
 
@@ -60,6 +60,13 @@ Since update 0.8 you can use State **[SV] Overlay** animation
 | `<onEnd:A>` | action when state gone | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onTick:A>` | action every second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<activeSkill:X, X, X>` | execute skill on target during state | Skill ID, Rate (perform once in X second), max radius (for select targets) ![ActiveState](https://user-images.githubusercontent.com/17162746/180620533-a39f765c-d30a-461b-b3db-60abb6e0adba.png) | -
+| `<speedMod:X>` | modify moving speed (move speed * X), 1 - 100%, 0.5 -50%, ... | Float value | -
+
+Examples for `speedMod`:
+```js
+speedMod: 0.5 \\ slow down character 50%
+speedMod: 1.2 \\ make character moving 20% faster
+```
 
 ⚠️ Examples for `activeSkill` you can find in Demo Project, map Active State (ID 34) 🗺️
 
