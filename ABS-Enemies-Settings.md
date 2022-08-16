@@ -68,7 +68,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<onHit: A>` | Script action, called when enemy get hitted (get health damage > 0) | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<teamId: X>` | Enemies with different team ID's will fight each other. **Player party Team Id always is 0** ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_TeamId.gif) | | 1
 | `<onDeathVar: X>` | +1 to this variable if this enemy is die (0 - no any variable, no count) | Variable ID | 0
-| `<label: S>` | label for quick pick this enemy on map via [uAPI script calls](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API#enemies) | Any single word (without spaces) | -
+| `<label: S>` | label for quick pick (for script calls) this enemy on map via [uAPI script calls](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API#enemies) | Any single word (without spaces) | -
 | `<turnAction: A>` | Script action, called every 1 second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<turnActionInBattle: A>` | Script action, called every 1 second when enemy in battle (have a target) | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 
