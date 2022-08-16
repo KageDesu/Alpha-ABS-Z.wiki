@@ -13,15 +13,21 @@ Example:
 ![AABSZ_interpreterExample](https://user-images.githubusercontent.com/17162746/184870371-ac32957b-2993-48ba-8c6a-da07d8713c92.png)
 
 
-## Commands list
+## Commands list ABS only events
 
 | Command | Description | Returns
 | --- | --- | --- |
 |`this.aaBattler()`| returns Game_Battler object of this ABS event | Game_Battler
-|`this.aaEvent()`| returns Game_Event  object of this ABS event | Game_Event 
-|`this.aaExecuteSAction(action)` | call [SAction](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)), action should be in quotes | -
 |`this.aaGainExp()`| Get exp from this ABS enemy and gain to Player | -
 |`this.aaChangeAIParam(paramName, value)`| Change this ABS event [AI parameter](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Enemies-Settings), paramName should be in quotes | -
+
+## Commands list Any event
+
+| Command | Description | Returns
+| --- | --- | --- |
+|`this.aaEvent()`| returns Game_Event object of this event | Game_Event 
+|`this.aaExecuteSAction(action)` | call [SAction](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)), action should be in quotes | -
+
 
 ## Examples 
 
