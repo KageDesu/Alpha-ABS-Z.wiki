@@ -24,6 +24,12 @@ Add `<ABS>` to a State's note and you will make the ABS State
 
 ![AABSZ_StateActionCount](https://user-images.githubusercontent.com/17162746/155201038-03acc324-c81f-4a4e-9f96-b2c1a9a5994d.png)
 
+**Moving Restriction (Stun)**
+
+Since update 0.7.5 you can set restriction **Cannot Move** for restrict character movement (stun)  
+
+![AABSZ_stunState](https://user-images.githubusercontent.com/17162746/184888698-d9ac2c78-55f8-4a5a-a116-0d34279df87e.png)
+
 
 **Other options works as usual**
 
@@ -35,7 +41,7 @@ You can define ABS parameters in Note section for ABS states like for Skills and
 
 ## Overlays
 
-Since update 0.8 you can use State **[SV] Overlay** animation    
+Since update 0.7 you can use State **[SV] Overlay** animation    
 
 ![stateOverlay](https://user-images.githubusercontent.com/17162746/180620349-5289c554-591a-4eed-ab3d-24472848d7c6.png)
 
@@ -47,6 +53,8 @@ Since update 0.8 you can use State **[SV] Overlay** animation
 ---
 
 ## ABS States parameters
+
+All parameters should be between `<ABS>` `</ABS>`
 
 ```js
 // X - Number value
@@ -60,7 +68,7 @@ Since update 0.8 you can use State **[SV] Overlay** animation
 | `<onEnd:A>` | action when state gone | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onTick:A>` | action every second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<activeSkill:X, X, X>` | execute skill on target during state | Skill ID, Rate (perform once in X second), max radius (for select targets) ![ActiveState](https://user-images.githubusercontent.com/17162746/180620533-a39f765c-d30a-461b-b3db-60abb6e0adba.png) | -
-| `<speedMod:X>` | modify moving speed (move speed * X), 1 - 100%, 0.5 -50%, ... | Float value | -
+| `<speedMod:X>` | modify moving speed (move speed * X) | Float value | -
 
 Examples for `speedMod`:
 ```js
