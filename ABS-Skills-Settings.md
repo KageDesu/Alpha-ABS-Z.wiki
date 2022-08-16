@@ -37,7 +37,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `usableIfState:X` | This skill available only if user affected by (have) State X | State ID | 0
 | `usableIfTargetState:X` | This skill take effect only on target affected by (have) State X | State ID | 0
 
-Examples of `reloadTime`:
+Examples for `reloadTime`:
 ```js
 reloadTime: 4 \\ 4 seconds reload after skill using
 reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result in seconds)
