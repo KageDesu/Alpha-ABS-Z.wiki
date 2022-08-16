@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above  
+⚠️ Information actual for version 0.7.5 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -62,14 +62,22 @@ _- get experience for enemy by his Event ID on map (only for ABS events)_
 > IS_SHOW_NOTIFY - show popUp? true or false  
 > _Example:_ `uAPI.gainExpForEnemyDb(10, true);`
 
+* uAPI.getEnemyByLabel( LABEL );  
+_- return first Game_Event object from Map by matching label ABS parameter_
+
+* uAPI.getEnemiesByLabel( LABEL );  
+_- return all Game_Events objects (array) from Map by matching label ABS parameter_
+
+> _Example:_ `uAPI.getEnemyByLabel("boss");` // returns Game_Event object with enemy that have ABS parameter `<label: boss>`
+
 ⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
 
 ### Skills
 
-* uAPI.lastUsedSkill();  
+* uAPI.lastUsedSkill();   
 _- return last used skill database object_  
 
-* uAPI.lastSkillUser();  
+* uAPI.lastSkillUser();   
 _- return last skill user, Character object (Event or Game_Player)_  
 
 * uAPI.lastUsedSkillTarget();  
