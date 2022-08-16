@@ -86,7 +86,20 @@ Character active buffs and debuffs icons you can see in top left cornver (by def
 
 ![AABSZ_BuffsIcons](https://user-images.githubusercontent.com/17162746/155201495-7e8d453b-7f2a-41f9-b99e-ca8c457d5b77.png)
 
+Enemies states you can see on Enemy UI
 
-Plugin parameters for visual settings is not implemented yet...
+![ABSZ_StatesOnEnemyInfo](https://user-images.githubusercontent.com/17162746/184889752-a2304964-1b4f-4e3d-a624-4fddf756718b.png)
+
+You can configurate states and buffs count and styling via Plugin Parameters -> **Buffs And States Settings** group  
+
+![2022-08-16_16-17-59](https://user-images.githubusercontent.com/17162746/184889404-ae6e69db-69ae-4968-96c0-69dc4bd11db2.png)
+
+Since update 0.7.5 states can be also above characters [optional]  
+![AABSZ_StatesAbove1](https://user-images.githubusercontent.com/17162746/184889644-fe0cf4f7-a3b3-4b7c-8c5c-529a9366466c.gif)  
+![AABSZ_StatesAbove2](https://user-images.githubusercontent.com/17162746/184889658-ae3c464c-a2bd-4a12-90a6-489c3617ac92.gif)
+
+  
+![AABSZ_StateIconsPP](https://user-images.githubusercontent.com/17162746/184889689-22f59288-81f5-46d3-a856-9ddb98f23169.png)
+
 
 ---
