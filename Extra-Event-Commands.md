@@ -28,5 +28,5 @@ Example:
 ```csharp
 this.aaExecuteSAction("ba_1"); // play balloon animation #1 for this event
 this.aaChangeAIParam("viewRadius", 8); // change viewRadius parameter for this event (enemy) to 8
-
+this.aaBattler().gainHp(100); // gain this event (enemy) 100 HP
 ```
