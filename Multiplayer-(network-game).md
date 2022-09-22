@@ -24,7 +24,7 @@ Since version 0.4 Alpha ABS Z can works with Alpha NET Z plugin.
 
 ⚠️ All automatic synchronization works only for players on same map  
 
-# PvP
+# Game Modes
 
 ## Turn ON PvP Mode
 
