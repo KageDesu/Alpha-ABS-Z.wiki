@@ -22,7 +22,7 @@
 
 **Can I use plugin in RPG Maker MV?**
 
-- Yes, but later, plugin will be ported to RPG Maker MV.
+- Yes, since Beta 0.8 Alpha ABS Z .js file works in RPG Maker MV as well
 
 **What about multiplayer plugin?**
 
