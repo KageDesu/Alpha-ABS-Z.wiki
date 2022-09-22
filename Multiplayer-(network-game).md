@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above
+⚠️ Information actual for version 0.8 and above
 
 Since version 0.4 Alpha ABS Z can works with Alpha NET Z plugin.
 
@@ -20,4 +20,15 @@ Since version 0.4 Alpha ABS Z can works with Alpha NET Z plugin.
 >`<eraseOnDead:Z>`    
 >`<shatterEffect:Z>`     
 
+4. Enemies spawning (every plugin methods and via uAPI) synchronized automatically since update 0.8.
+
 ⚠️ All automatic synchronization works only for players on same map  
+
+# PvP
+
+You can Turn ON PvP mode (when player can damage antoher players)
+
+Go to the **Plugin Parameters** -> Multiplaye group -> `Game Mode` -> select `PvP` from list
+
+![PvPSettings](https://user-images.githubusercontent.com/17162746/191835352-93a551f8-9b26-486f-a73b-a90ceaa08e92.png)
+
