@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7.5 and above
+⚠️ Information actual for version 0.8 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
