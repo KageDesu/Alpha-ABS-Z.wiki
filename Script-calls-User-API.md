@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7.5 and above  
+⚠️ Information actual for version 0.8 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -69,6 +69,11 @@ _- return first Game_Event object from Map by matching label ABS parameter_
 _- return all Game_Events objects (array) from Map by matching label ABS parameter_
 
 > _Example:_ `uAPI.getEnemyByLabel("boss");` // returns Game_Event object with enemy that have ABS parameter `<label: boss>`
+
+* uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT);
+_- change enemy or character HP with PopUp text_
+
+> _Example:_ `uAPI.gainHpForBattler(8, -10, false)`// decrease HP by 10 for Enemy (event 8) and show's PopUp text above
 
 ⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
 
