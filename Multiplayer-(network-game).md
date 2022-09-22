@@ -26,9 +26,21 @@ Since version 0.4 Alpha ABS Z can works with Alpha NET Z plugin.
 
 # PvP
 
+## Turn ON PvP Mode
+
 You can Turn ON PvP mode (when player can damage antoher players)
 
 Go to the **Plugin Parameters** -> Multiplaye group -> `Game Mode` -> select `PvP` from list
 
 ![PvPSettings](https://user-images.githubusercontent.com/17162746/191835352-93a551f8-9b26-486f-a73b-a90ceaa08e92.png)
+
+## Extra script calls
+
+`uAPI.getWhoKillMeInPvP(INFO_TYPE)` - return information about player that killed current client
+
+Where  `INFO_TYPE` can ge: actor, actorId, netId, actorName, playerName, playerIndex
+
+Example: `uAPI.getWhoKillMeInPvP("actorName");` - returns Reid (for example) if player killed this client played for Reid character
+
+
 
