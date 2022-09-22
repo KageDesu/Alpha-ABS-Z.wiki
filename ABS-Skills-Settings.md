@@ -33,6 +33,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `targetLimit:E` | Max targets that skill can damage at same time. 0 - no limits. | Number [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values) | 0
 | `targetLimitType:E` | If `targetLimit` > 0, you can specify target selecting priority | 0 - random, 1 - nearest, 2 - far. [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)| 0
 | `repeat:X` | Action repeat times ![AABSZ_RepeatSkills](https://user-images.githubusercontent.com/17162746/184886704-ac861662-f759-4f81-944e-253025f2f12f.gif) | - | 1
+| `repeatOnUse:X` | Action repeat at start (using) times ![AABSZ_RepeatOnUse](https://user-images.githubusercontent.com/17162746/191834301-d1762e1d-c58b-4c2b-a229-9c1813288fd7.gif) | - | 1
 | `repeatDelay:X` | delay between action repeats, if `repeat` > 1 | Milliseconds | 120
 | `usableIfState:X` | This skill available only if user affected by (have) State X | State ID | 0
 | `usableIfTargetState:X` | This skill take effect only on target affected by (have) State X | State ID | 0
