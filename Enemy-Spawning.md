@@ -65,7 +65,7 @@ uAPI.spawnEnemyAround(1, 10, 20, 2); // Spawn Enemy Event with ID 1 around map c
 Methods, that can help you control spawning process:  
 `uAPI.getLastSpawnedEnemy();` - return last spawned Enemy _(Game_Event object)_ or null  
 `uAPI.isEnemyBeenSpawned();` - **returns true if enemy been spawned** after last spawn script called  
-
+`uAPI.getSpawnEnemiesAlive();` - returns **alive** spawned  enemies count   
 
 ## Spawn Event (Spawn Point)
 
