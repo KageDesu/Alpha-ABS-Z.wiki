@@ -1,5 +1,7 @@
 ⚠️ Information actual for version 0.8.5 and above
 
+![](https://github.com/KageDesu/TestRepo/raw/master/Encounters.GIF)
+
 You can spawn enemies using default RPG Maker Map Encounters
 
 ![2022-10-10_22-04-39](https://user-images.githubusercontent.com/17162746/194935926-46d6c370-16ff-40c0-a5e9-8bcd08ab426c.png)
