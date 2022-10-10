@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above
+⚠️ Information actual for version 0.8.5 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -66,10 +66,13 @@ reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result
 | `weaponMotion:Z` | Is should play [weapon motion](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions) when use? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/ABSZ_WeapMotion.gif) | - | 0
 | `weaponMotionType:X` | Weapon motion type ID, see [Weapon Motions](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions). 0 - weapon in hands. Works only with `weaponMotion:1` | ID | 0
 | `animaXPriority:X` | See [Weapon Motions](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions). 1 - priority. 0 - not priority. 2 - both animations | 0, 1, 2 | 1
+| `extraAnimation:S` | Extra animation filename. ![AABSZ_ExtraAnimation](https://user-images.githubusercontent.com/17162746/194939853-42f75f28-bd7a-42f6-a745-48df720c9de8.gif) File naming rules same as for `<skillImg>` | file name from Pictures folder | -
+| `extraAnimationOX:X` | Extra animation offset by X | in pixels | 0
+| `extraAnimationOY:X` | Extra animation offset by Y | in pixels | 0
+| `extraAnimationSE:S` | Extra animtion sound effect | SE filename | -
 
 
-
-#### Projectile skill image filename rule
+#### Projectile skill and Extra animations image filename rule
 
 Example: `firebullet(3,5).png`
 
@@ -78,11 +81,12 @@ Example: `firebullet(3,5).png`
 > 3 - frame count  
 > 5 - frame change speed
 
-Usage:
+Examples of usage:
 ```js
 <ABS>
 ...
 skillImg:firebullet(3,5)
+extraAnimation:MeteorRain(19,3)
 </ABS>
 ```
 
