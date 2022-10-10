@@ -93,14 +93,11 @@ uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character HP w
 
 ### Skills
 
-* uAPI.lastUsedSkill();   
-_- return last used skill database object_  
-
-* uAPI.lastSkillUser();   
-_- return last skill user, Character object (Event or Game_Player)_  
-
-* uAPI.lastUsedSkillTarget();  
-_- return last used skill target, Character object (Event or Game_Player)_  
+```csharp
+uAPI.lastUsedSkill();   //return last used skill database object
+uAPI.lastSkillUser();  // return last skill user, Character object (Event or Game_Player)
+uAPI.lastUsedSkillTarget();  // return last used skill target, Character object (Event or Game_Player)
+```
 
 ⚠️ Example (in Demo project) -> **Skill 301** uses `<onHit:ce_4>` and call this script calls via **Common Event 4**  
 
