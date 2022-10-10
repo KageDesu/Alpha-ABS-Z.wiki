@@ -70,26 +70,23 @@ uAPI.resetMapScroll();  // reset camera to center
 
 ### Enemies
 
-* uAPI.gainExpForEnemyDb( ENEMY_DB_ID, IS_SHOW_NOTIFY );  
-_- get experience for enemy by his database ID_  
-
-* uAPI.gainExpForEnemyEv( EVENT_ID, IS_SHOW_NOTIFY );  
-_- get experience for enemy by his Event ID on map (only for ABS events)_  
-
+```csharp
+uAPI.gainExpForEnemyDb( ENEMY_DB_ID, IS_SHOW_NOTIFY );  //get experience for enemy by his database ID
+uAPI.gainExpForEnemyEv( EVENT_ID, IS_SHOW_NOTIFY );  //get experience for enemy by his Event ID on map (only for ABS events)  
+```
 > IS_SHOW_NOTIFY - show popUp? true or false  
 > _Example:_ `uAPI.gainExpForEnemyDb(10, true);`
 
-* uAPI.getEnemyByLabel( LABEL );  
-_- return first Game_Event object from Map by matching label ABS parameter_
-
-* uAPI.getEnemiesByLabel( LABEL );  
-_- return all Game_Events objects (array) from Map by matching label ABS parameter_
+```csharp
+uAPI.getEnemyByLabel( LABEL );  //return first Game_Event object from Map by matching label ABS parameter
+uAPI.getEnemiesByLabel( LABEL );  //return all Game_Events objects (array) from Map by matching label ABS parameter
+```
 
 > _Example:_ `uAPI.getEnemyByLabel("boss");` // returns Game_Event object with enemy that have ABS parameter `<label: boss>`
 
-* uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT);
-_- change enemy or character HP with PopUp text_
-
+```csharp
+uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character HP with PopUp text
+```
 > _Example:_ `uAPI.gainHpForBattler(8, -10, false)`// decrease HP by 10 for Enemy (event 8) and show's PopUp text above
 
 ⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
