@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.1 and above
+⚠️ Information actual for version 0.8.5 and above
 
 # About new ABS skills
 
@@ -40,6 +40,10 @@ In RPG Maker all weapon by default using Attack (001) skill, but you can change 
 equipped another weapon by Traits: Attack -> Attack Skill  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HowChangeAttackSkill.png)
+
+Since update 0.8.5 you have alternative way to setup Attack skill for weapon.  
+Add `<attackSkill:ID>` to weapon's Note, where ID - skill ID.  
+_This way mostly for RPG Maker MV, becouse MV not have Attack Skill trait, but works in MZ as well_
 
 ## Some Skills Examples
 
