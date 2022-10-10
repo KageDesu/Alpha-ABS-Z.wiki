@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above  
+⚠️ Information actual for version 0.8.5 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -7,10 +7,14 @@
 
 ### ABS System
 
-* uAPI.resumeABS();
-* uAPI.pauseABS();
+```csharp
+uAPI.resumeABS();
+uAPI.pauseABS();
+```
 
-* uAPI.scriptAction(ACTION, CHAR, DELAY);
+```csharp
+uAPI.scriptAction(ACTION, CHAR, DELAY);
+```
 > `ACTION` - [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API)  
 > `CHAR` - null, $gamePlayer, event object or `this` (current Event) _(OPTIONAL)_  
 > `DELAY` - delay before call in milliseconds _(OPTIONAL)_  
@@ -18,18 +22,29 @@
 > _Example:_ play Balloon animation 1 above this Event after 100ms delay - `uAPI.scriptAction("ba_1", this, 100);`  
 > _Example:_ turn ON self switch A for event 18 - `uAPI.scriptAction("ss_A_true_18");`  
 
+```csharp
+uAPI.playExtraAnimation(X, Y, FILENAME, SE, OX, OY);  // play extra animation in map point X, Y  
+```
+ Extra animation - it's animation implemented by image separated by frames   
+ It's same as `<extraAnimation>` ABS Skill parameter, [read here for more details](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills-Settings)  
+
+> _Example:_ `uAPI.playExtraAnimation(10, 10, "MeteorRain(19,3)", "Thunder8")`
 
 ### UI
 
-* uAPI.editUI(); _- starts UI editor scene_
-* uAPI.showUI();
-* uAPI.hideUI();
-* uAPI.resetUserUISettings(); - _reset all UI settings (changed via Editor or Script calls) to defaults (from Plugin Parameters)_  
+```csharp
+uAPI.editUI(); // starts UI editor scene
+uAPI.showUI();
+uAPI.hideUI();
+uAPI.resetUserUISettings(); // reset all UI settings (changed via Editor or Script calls) to defaults (from Plugin Parameters)  
+```
 
 ### Skill Panel
 
-* uAPI.setSkillToPanel(ID, SLOT_SYMBOL);
-* uAPI.setItemToPanel(ID, SLOT_SYMBOL);
+```csharp
+uAPI.setSkillToPanel(ID, SLOT_SYMBOL);
+uAPI.setItemToPanel(ID, SLOT_SYMBOL);
+```
 
 > `ID` - it's skill or item ID from database  
 > `SLOT_SYMBOL` - it's slot key (1,2 or E...)
@@ -41,15 +56,17 @@
 > _Example:_ Add item 10 in any empty slot `uAPI.setItemToPanel(10);`  
 
 
-
-* uAPI.getSkillIdFromPanel(SLOT_SYMBOL);  
-_- return skill or item ID from skill slot, or 0 if slot is empty_
+```csharp
+uAPI.getSkillIdFromPanel(SLOT_SYMBOL);  //return skill or item ID from skill slot, or 0 if slot is empty
+```
 
 ### Camera
 
-* uAPI.enableMapScroll();
-* uAPI.disableMapScroll();
-* uAPI.resetMapScroll(); _- reset camera to center_
+```csharp
+uAPI.enableMapScroll();
+uAPI.disableMapScroll();
+uAPI.resetMapScroll();  // reset camera to center
+```
 
 ### Enemies
 
