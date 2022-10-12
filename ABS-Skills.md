@@ -43,7 +43,7 @@ equipped another weapon by Traits: Attack -> Attack Skill
 
 Since update 0.8.5 you have alternative way to setup Attack skill for weapon.  
 Add `<attackSkill:ID>` to weapon's Note, where ID - skill ID.  
-_This way mostly for RPG Maker MV, becouse MV not have Attack Skill trait, but works in MZ as well_
+_This way mostly for RPG Maker MV, because MV not have Attack Skill trait, but works in MZ as well_
 
 ## Some Skills Examples
 
