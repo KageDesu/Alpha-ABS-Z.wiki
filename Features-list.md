@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.5 and above  
+⚠️ Information actual for version 0.8.5 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -47,7 +47,7 @@ This is list some features that I plan to implement in plugin in future.
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
 | Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
 | Landmines and Traps | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) |
-| Map Encounters | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters) |
+| Map Encounters | ✔️ | - | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters) |
 | Motion System (1 and 2) | ❌ | ❌ | Deprecated. Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Firearms | ❌ | ✔️ | Supports for modern firearm weapons (rifles, smgs, rocket launchers) with different magazine sizes |
 | Ammunition | ❌ | ✔️ | Supports for ammunition for certain weapons (like Bows) |
