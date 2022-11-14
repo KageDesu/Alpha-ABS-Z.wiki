@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.5 and above  
+⚠️ Information actual for version 0.8.6 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -12,6 +12,7 @@ This is list some features that I plan to implement in plugin in future.
 | Effseker animation for projectiles | ❌ |
 | Extended Item's PopUp | ✔️ Check [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) |
 | Visual Item's Drop | ✔️ Check [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) |
+| Dynamic ABS parameters | ✔️ Check [Extended Values in ABS Parameters](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values#extended-value-in-abs-parameters) |
 | _Will be more ..._ | - |
 
 ***
