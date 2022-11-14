@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.5 and above
+⚠️ Information actual for version 0.8.6 and above
 
 **Alpha ABS Z have embedded enemies spawning system**
 
@@ -59,6 +59,11 @@ uAPI.spawnEnemyAround(1, 10, 20, 2); // Spawn Enemy Event with ID 1 around map c
 
 `uAPI.spawnEnemyNearPlayer(ID, DIST);` - spawn enemy around player within DIST (maximum distance)  
 > `ID, DIST` - all arguments is [Extended Values](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
+
+`uAPI.setSpawnEnemyAnimation(ID);` - next spawning will be with animation (on spawned character)  
+> `ID` - animation ID from database. 0 - no animation.
+
+![EncountersMz](https://user-images.githubusercontent.com/17162746/201765657-78919277-d80f-44ad-a944-4635ca076728.gif)
 
 ---
 
