@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7.5 and above
+⚠️ Information actual for version 0.8.6 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -9,14 +9,17 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 // Z - Only 1 or 0 value (True = 1, False = 0)
 // S - Text value
 // A - Script action
+// E - Extended Value 
 ```
+
+How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
 
 ### Main Group
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<viewRadius:X>` | on how many map cells sees enemy | map cells count | 5
-| `<returnRadius:X>` | how far can the enemy move away from the place where the battle begins | map cells count | 12
+| `<viewRadius:E>` | on how many map cells sees enemy | map cells count | 5
+| `<returnRadius:E>` | how far can the enemy move away from the place where the battle begins | map cells count | 12
 | `<onDeath:A>` | script action, called when enemy is die | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<noPassVisionRegions:X,...>` | regions ID through which this enemy will not see ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_VisionRestrictionForEnemies.png) | region ID's separated by comma | -
 | `<noPassVisionTerrains:X,...>` | terraing TAGS through which this enemy will not see | terrains Tag's separated by comma (1-7) | -
@@ -30,6 +33,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<deadSwitch:S>` | Will turn ON this self.switch when enemy is die | A, B, C, D | -
 | `<weaponMotionType:X>` | [Weapon Motion Type](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions) for skills with Weapon Motions. 0 - nothing ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/ABSZ_WeapMotionForEnemies.gif)| - | 0
 | `<lootDropOnDeath:Z>` | Auto Loot (from Database `Drop Items` and `Gold`) Drop on Death (require [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) plugin) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDrop.gif) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDropItems.png) | | 1
+| `<heavy:E>` | If 1 this enemy can't be moved by `Impulse` skills | | 0
 
 ### Visual Group
 
@@ -54,8 +58,8 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | --- | --- | --- | --- |
 | `<approachMoveData:X, X, X>` | Enemy approach settings (in battle) | Start range , Frequency, Speed | 3, 5, 4
 | `<inBattleMoveData:X, X, X, Z>` | In battle moving settings | Min Dist to target, Frequency, Speed, Is Can make random move? | 1, 3, 3, 0
-| `<noMoveInBattle:Z>` | If 1 - enemy can't moving during battle (always stay still during battle) |  | 0
-| `<noApproach:Z>` | If 1 - enemy can't approach target during battle (will moving only as Event moving type configurated) |  | 0
+| `<noMoveInBattle:E>` | If 1 - enemy can't moving during battle (always stay still during battle) |  | 0
+| `<noApproach:E>` | If 1 - enemy can't approach target during battle (will moving only as Event moving type configurated) |  | 0
 
 
 ### Other Group
@@ -66,7 +70,7 @@ If you don't know how add enemy on map, read [this](https://github.com/KageDesu/
 | `<expVar: X>` | For killing this enemy, experience will be given from this variable _(0 - from database EXP enemy parameter)_ | Variable ID | 0
 | `<autoExp: Z>` | If 1 - player will receive exp automatically after kill this enemy. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABZ_AutoExp.gif) |  | 1
 | `<onHit: A>` | Script action, called when enemy get hitted (get health damage > 0) | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
-| `<teamId: X>` | Enemies with different team ID's will fight each other. **Player party Team Id always is 0** ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_TeamId.gif) | | 1
+| `<teamId: E>` | Enemies with different team ID's will fight each other. **Player party Team Id always is 0** ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_TeamId.gif) | | 1
 | `<onDeathVar: X>` | +1 to this variable if this enemy is die (0 - no any variable, no count) | Variable ID | 0
 | `<label: S>` | label for quick pick (for script calls) this enemy on map via [uAPI script calls](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API#enemies) | Any single word (without spaces) | -
 | `<turnAction: A>` | Script action, called every 1 second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
