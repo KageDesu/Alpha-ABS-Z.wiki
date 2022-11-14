@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.5 and above
+⚠️ Information actual for version 0.8.6 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -18,10 +18,10 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `radius:X` | skill effect zone radius in map cells. _Minimum value is 1._ | map cells count | 1
-| `range:X` | max distance for skill, 0 - effect on self, 1 - effect on facing target (for melee) | map cells count | 1
+| `radius:E` | skill effect zone radius in map cells. _Minimum value is 1._ | map cells count | 1
+| `range:E` | max distance for skill, 0 - effect on self, 1 - effect on facing target (for melee) | map cells count | 1
 | `direction:X` | 0 - facing direction, 1 - point position (mouse click position), 2 - point direction (mouse click direction) | can be three values: 0, 1, 2 | 0
-| `speed:X` | effect apply speed (fly to target speed), 0 - skill will be applied instantly, more 0 - for skill will be created projectile on map (vector) | fly speed value, more - faster | 0
+| `speed:E` | effect apply speed (fly to target speed), 0 - skill will be applied instantly, more 0 - for skill will be created projectile on map (vector) | fly speed value, more - faster | 0
 
 ### Main Group
 
@@ -29,14 +29,19 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | --- | --- | --- | --- |
 | `friendlyEffect:Z` | if 1 - skill effect can be applied on allies (for create healing, buff or friendlyfire skills) | - | 0
 | `opponentsEffect:Z` | if 1 - skill effect can be applied on enemies | - | 1
-| `reloadTime:X or S` | skill reload (cooldown) time after using. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_reloadTime.png) See examples below | Can be value in seconds or formula | 0
+| `reloadTime:E or S` | skill reload (cooldown) time after using. ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_reloadTime.png) See examples below | Can be value in seconds or formula | 0
 | `targetLimit:E` | Max targets that skill can damage at same time. 0 - no limits. | Number [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values) | 0
 | `targetLimitType:E` | If `targetLimit` > 0, you can specify target selecting priority | 0 - random, 1 - nearest, 2 - far. [E](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)| 0
-| `repeat:X` | Action repeat times ![AABSZ_RepeatSkills](https://user-images.githubusercontent.com/17162746/184886704-ac861662-f759-4f81-944e-253025f2f12f.gif) | - | 1
-| `repeatOnUse:X` | Action repeat at start (using) times ![AABSZ_RepeatOnUse](https://user-images.githubusercontent.com/17162746/191834301-d1762e1d-c58b-4c2b-a229-9c1813288fd7.gif) | - | 1
-| `repeatDelay:X` | delay between action repeats, if `repeat` > 1 | Milliseconds | 120
-| `usableIfState:X` | This skill available only if user affected by (have) State X | State ID | 0
-| `usableIfTargetState:X` | This skill take effect only on target affected by (have) State X | State ID | 0
+| `repeat:E` | Action repeat times ![AABSZ_RepeatSkills](https://user-images.githubusercontent.com/17162746/184886704-ac861662-f759-4f81-944e-253025f2f12f.gif) | - | 1
+| `repeatOnUse:E` | Action repeat at start (using) times ![AABSZ_RepeatOnUse](https://user-images.githubusercontent.com/17162746/191834301-d1762e1d-c58b-4c2b-a229-9c1813288fd7.gif) | - | 1
+| `repeatDelay:E` | delay between action repeats, if `repeat` > 1 | Milliseconds | 120
+| `usableIfState:E` | This skill available only if user affected by (have) State X | State ID | 0
+| `usableIfTargetState:E` | This skill take effect only on target affected by (have) State X | State ID | 0
+| `impulse:E` | Knockback character, where X - power. ![AABSZ_ImpulseType1](https://user-images.githubusercontent.com/17162746/201762648-186513a9-bc68-4e35-891d-4a746a8d7657.gif) | map cells count | 0
+| `impulseRandom:Z` | If 1 - knockback in random direction | - | 0
+| `impulseJump:Z` | If 1 - character will jump on knockback instead of moving ![AABSZ_ImpulseType2](https://user-images.githubusercontent.com/17162746/201763193-f0db784b-61da-440c-aec1-66ca2cd7b3bf.gif) | - | 0
+| `pierce:E` | Pierce targets, only for projectile skills ![AABZ_Pierce](https://user-images.githubusercontent.com/17162746/201763266-1ae05aa5-b4bb-4b3a-99ef-b41dda3e12d1.gif) | max targets count | 0
+| `pierceContinues:Z` | If 1 - pierce same targets if projectile still in target ![AABZ_ContinuesPierce](https://user-images.githubusercontent.com/17162746/201763291-8cac89a1-2529-4b88-bb48-91f67e5d8cc8.gif) | - | 0
 
 Examples for `reloadTime`:
 ```js
@@ -58,7 +63,7 @@ reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result
 | `selectorOpacity:X` | Select zone image opacity level | 0 - 255 | 220
 | `skillImg:S` | Image for projectiles skills ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImage.png). File naming rules see below.  | file name from Pictures folder | -
 | `hitOffset:X` | Hit box size for projectile skill image | in pixels | 28
-| `hitAnimationId:X` | Extra skill hit animation on map, if > 0 replace `Animation` from Database ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HitAnimationDBReplace.png). Use this if you want that skill have different animation on map and in default battle | Animation ID | 0
+| `hitAnimationId:E` | Extra skill hit animation on map, if > 0 replace `Animation` from Database ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HitAnimationDBReplace.png). Use this if you want that skill have different animation on map and in default battle | Animation ID | 0
 | `noContact:Z` | For projectile skills. if 1 - skill executed always (like when range is out) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_1.gif), if 0 - only when reach target (point) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_0.gif) | - | 0
 | `animationOnMap:Z` | If 1 - animation will playing **always on map**, if 0 - depends on skill target (map or character) | - | 0
 | `noPassRegions:X,X,...` | **Not pass** map `regions ID` (separated by comma) for this skill | 1-255 | -
