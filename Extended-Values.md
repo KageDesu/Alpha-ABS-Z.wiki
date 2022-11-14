@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above
+⚠️ Information actual for version 0.8.6 and above
 
 If Script Call supports **Extended Values** that means you can use not just number, but special shortcuts
 
@@ -39,7 +39,28 @@ Some plugin parameters supports extended values as well. You will see special ke
 ![extValuePP2](https://user-images.githubusercontent.com/17162746/180616120-2483ce16-d8b4-4181-bd54-3210a931d6a3.png)
 
 ### Extended Value in ABS Parameters
-Some Enemies or Skills ABS parameters support extended values as well. You will see value type `E` in parameters table.
+Some Enemies and Skills ABS parameters support extended values as well. You will see value type `E` in parameters table.
 For example ABS skill parameter `<targetLimit:E>`
 
 ⚠️ You don't need quotes when write extend value in ABS parameters, for example: `<targetLimit:2|V>` _(value will be from Variable ID 2)_  
+
+####  Skills ABS parameters that supports Extended values
+
+More about parameters (and how use them) you can read here: [ABS Skills settings](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills-Settings): 
+
+| Parameter | Parameter | Parameter |
+| --- | --- | --- |
+| `radius` | `range` | `speed` |
+| `reloadTime` | `targetLimit` | `repeat` |
+| `repeatOnUse` | `repeatDelay` | `usableIfState` |
+| `usableIfTargetState` | `impulse` | `pierce` |
+| `hitAnimationId` |
+
+####  Enemies ABS parameters that supports Extended values
+
+More about parameters (and how use them) you can read here: [ABS Enemies settings](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Enemies-Settings): 
+
+| Parameter | Parameter | Parameter |
+| --- | --- | --- |
+| `returnRadius` | `viewRadius` | `heavy` |
+| `teamId` | `noMoveInBattle` | `noApproach` |
