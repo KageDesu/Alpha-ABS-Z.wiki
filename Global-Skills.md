@@ -1,8 +1,6 @@
-⚠️ Information actual for version 0.5 and above
+⚠️ Information actual for version 0.8.7 and above
 
 You can execute [ABS skills](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) via script calls or [Script Actions](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)).
-
-⚠️ Projectile ABS Skills not supported yet (skills with parameter speed > 0)  
 
 ## Rules
 
@@ -45,6 +43,23 @@ Example:
 ```csharp
 uAPI.executeAASkillOnChar(0, -1, 144, 6); // Execute skill (id 144) against all (-1) direct on Event (id 6). Reference battler is Player's Actor (0)
 ```
+
+`uAPI.executeAASkillOnMapProjFromPoint(OWNER_ID, TEAM_ID, SKILL_ID, X, Y, DIRECTION)` - execute projectile ABS skill from point X,Y on map in direction
+> X, Y - Map Point X, Y
+> Where: DIRECTION - 2 (down), 4 (left), 6 (right), 8 (up)
+
+Example:
+```csharp
+uAPI.executeAASkillOnMapProjFromPoint(0, -1, 144, 10, 10, 8); // Execute skill (id 144) against all (-1) from map point (10, 10) in up direction (8). Reference battler is Player's Actor (0)
+```
+
+`uAPI.executeAASkillOnMapProjFromPoint(OWNER_ID, TEAM_ID, SKILL_ID, X, Y, X2, Y2)` - same as above, but execute projectile from X,Y to X2,Y2
+> X2, Y2 - Target map Point X, Y
+
+
+`uAPI.executeAASkillOnMapProjFromChar(OWNER_ID, TEAM_ID, CHAR_ID)` - execute projectile ABS skill from event CHAR_ID in HIS DIRECTION
+
+`uAPI.executeAASkillOnMapProjFromChar(OWNER_ID, TEAM_ID, CHAR_ID, X, Y)` - execute projectile ABS skill from event CHAR_ID to X, Y position
 
 ## Script Actions
 
