@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.6 and above  
+⚠️ Information actual for version 0.8.7 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -34,7 +34,7 @@ This is list some features that I plan to implement in plugin in future.
 | Fog of War | ✔️ | ✔️ | Optional. Standalone [Fog Of War plugin](https://kdworkshop.net/plugins/fog-of-war/) support |
 | Full Gamepad support | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad) |
 | Second Battle System | ✔️ | - | In Alpha ABS Z you can start default battle in any time |
-| Enemy Vision | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) |
+| Enemy Vision | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) |
 | Enemies Editor | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemies-Editor) |
 | Extra Target Info | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Extra-Target-Event-Info) |
 | Map Skill Window | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Skills-Window) |
@@ -42,7 +42,7 @@ This is list some features that I plan to implement in plugin in future.
 | Links in Messages | ✔️ | - | Optional. Available as [standalone plugin](https://kdworkshop.net/plugins/help-in-messages/) support |
 | Absorb Barriers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) |
 | AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
-| Blood Splatter Effect (Low HP) | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
+| Blood Splatter Effect (Low HP) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
 | Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
 | Defense Towers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) |
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
