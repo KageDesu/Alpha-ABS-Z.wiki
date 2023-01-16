@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.6 and above
+⚠️ Information actual for version 0.8.7 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -40,8 +40,14 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `impulse:E` | Knockback character, where X - power. ![AABSZ_ImpulseType1](https://user-images.githubusercontent.com/17162746/201762648-186513a9-bc68-4e35-891d-4a746a8d7657.gif) | map cells count | 0
 | `impulseRandom:Z` | If 1 - knockback in random direction | - | 0
 | `impulseJump:Z` | If 1 - character will jump on knockback instead of moving ![AABSZ_ImpulseType2](https://user-images.githubusercontent.com/17162746/201763193-f0db784b-61da-440c-aec1-66ca2cd7b3bf.gif) | - | 0
+| `impulseReversed:Z` | If 1 - reversed impulse, bring enemy closer to you. Uses with impulse:X > 0 | - | 0
 | `pierce:E` | Pierce targets, only for projectile skills ![AABZ_Pierce](https://user-images.githubusercontent.com/17162746/201763266-1ae05aa5-b4bb-4b3a-99ef-b41dda3e12d1.gif) | max targets count | 0
 | `pierceContinues:Z` | If 1 - pierce same targets if projectile still in target ![AABZ_ContinuesPierce](https://user-images.githubusercontent.com/17162746/201763291-8cac89a1-2529-4b88-bb48-91f67e5d8cc8.gif) | - | 0
+| `explosive:E` | Extra damage in X radius area ![AABSZ_explosiveBase](https://user-images.githubusercontent.com/17162746/212772502-ac799812-9406-4cc6-9e42-008a9bb93c85.gif) | - | 0
+| `explosiveDmgKoef:E` | Damage coefficient from SKill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
+| `explosiveDmgSkill:E` | Execute another ABS Skill on each target in affected area | Skill ID | 0
+| `multiProjectile:E` | Starts multiple projectiles. 1 - In 4 directions, 2 - In diagonal, 3 - 8 directions. | 1,2,3 | 0
+| `homingProjectile:Z` | Only for projectiles. If 1 - projectile will follow target ![AABSZ_HomingProjectile](https://user-images.githubusercontent.com/17162746/212772868-8474d8e5-1a20-41dc-bcdc-0b184a56dd5a.gif) | - | 0
 
 Examples for `reloadTime`:
 ```js
@@ -49,6 +55,19 @@ reloadTime: 4 \\ 4 seconds reload after skill using
 reloadTime: this.agi - this.hp / 10 \\ reload time calculated by formula (result in seconds)
 ```
 
+Examples for `multiProjectile`:
+
+`<multiProjectile:1>`  
+![AABSZ_MultiProj1](https://user-images.githubusercontent.com/17162746/212773151-19700a36-2a0f-4ef4-a44f-d2174f3c8457.gif)  
+
+`<multiProjectile:2>`  
+If 2: ![AABSZ_MultiProj2](https://user-images.githubusercontent.com/17162746/212773147-69a161f1-e8be-4c3e-bfca-612fd37cd84c.gif)  
+
+`<multiProjectile:3>`  
+![AABSZ_MultiProj3](https://user-images.githubusercontent.com/17162746/212773076-2a0f2b6a-258e-4c2a-8058-5b7139f3dc34.gif)  
+  
+
+  
 ***
 
 
