@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.5 and above  
+⚠️ Information actual for version 0.8.7 and above  
 ⚠️ Page is not complete yet...
 
 ***
@@ -100,5 +100,9 @@ uAPI.lastUsedSkillTarget();  // return last used skill target, Character object 
 ```
 
 ⚠️ Example (in Demo project) -> **Skill 301** uses `<onHit:ce_4>` and call this script calls via **Common Event 4**  
+
+### Pop Up's
+
+** IN DEV **
 
 ***
