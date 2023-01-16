@@ -61,7 +61,7 @@ Examples for `multiProjectile`:
 ![AABSZ_MultiProj1](https://user-images.githubusercontent.com/17162746/212773151-19700a36-2a0f-4ef4-a44f-d2174f3c8457.gif)  
 
 `<multiProjectile:2>`  
-If 2: ![AABSZ_MultiProj2](https://user-images.githubusercontent.com/17162746/212773147-69a161f1-e8be-4c3e-bfca-612fd37cd84c.gif)  
+![AABSZ_MultiProj2](https://user-images.githubusercontent.com/17162746/212773147-69a161f1-e8be-4c3e-bfca-612fd37cd84c.gif)  
 
 `<multiProjectile:3>`  
 ![AABSZ_MultiProj3](https://user-images.githubusercontent.com/17162746/212773076-2a0f2b6a-258e-4c2a-8058-5b7139f3dc34.gif)  
