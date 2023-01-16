@@ -103,6 +103,31 @@ uAPI.lastUsedSkillTarget();  // return last used skill target, Character object 
 
 ### Pop Up's
 
-** IN DEV **
+You can show custom Pop Up's
+
+```csharp
+uAPI.showPopUpOnChar(CHAR_ID, STYLE_ID, VALUE, IS_TEXT); // Show Pop Up Above Map Character (Event)
+```
+> STYLE_ID - style ID from Plugin Parameters -> `Pop Up Settings` -> `Pop Up Tables`. Can be null (default style)  
+
+<img width="242" alt="AABSZ_PopUpStyleId" src="https://user-images.githubusercontent.com/17162746/212770266-d8c9aa15-16d0-4ef1-abeb-aa471e47a753.png">
+
+> IS_TEXT - show value as is, if IS_TEXT is true, in other case value will be [Extended value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
+
+> _Example:_ `uAPI.showPopUpOnChar(10, null, 'test', true)` // Show "Test" Pop Up above Event with ID 10
+
+```csharp
+uAPI.showPopUpOnMap(X, Y, STYLE_ID, VALUE, IS_TEXT); // Show Pop Up Above Map Cell (X, Y)
+```
+
+```csharp
+uAPI.showPopUpOnScreen(X, Y, STYLE_ID, VALUE, IS_TEXT); // Show Pop Up On Screen (X, Y - in pixels)
+```
+
+⚠️ Examples you can find in Demo Project, map uAPI (ID 5) 🗺️
+
+
+![AABSZ_uAPIPOPUP](https://user-images.githubusercontent.com/17162746/212769924-9a504b13-c0cc-4bcf-bcce-6fe55fa67098.gif)
+
 
 ***
