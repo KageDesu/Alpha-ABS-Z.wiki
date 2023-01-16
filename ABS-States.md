@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7.5 and above
+⚠️ Information actual for version 0.8.7 and above
 
 ## Buffs and Debuffs
 
@@ -67,7 +67,7 @@ All parameters should be between `<ABS>` `</ABS>`
 | `<onStart:A>` | action when state is recived | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onEnd:A>` | action when state gone | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<onTick:A>` | action every second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
-| `<activeSkill:X, X, X>` | execute skill on target during state | Skill ID, Rate (perform once in X second), max radius (for select targets) ![ActiveState](https://user-images.githubusercontent.com/17162746/180620533-a39f765c-d30a-461b-b3db-60abb6e0adba.png) | -
+| `<activeSkill:X, X, X>` | execute skill on target during state | Skill ID, Rate (perform once in X second), max radius (for select targets), if 0 - self (state owner) ![ActiveState](https://user-images.githubusercontent.com/17162746/180620533-a39f765c-d30a-461b-b3db-60abb6e0adba.png) | -
 | `<speedMod:X>` | modify moving speed (move speed * X) | Float value | -
 
 Examples for `speedMod`:
@@ -76,7 +76,10 @@ speedMod: 0.5 \\ slow down character 50%
 speedMod: 1.2 \\ make character moving 20% faster
 ```
 
-⚠️ Examples for `activeSkill` you can find in Demo Project, map Active State (ID 34) 🗺️
+Example of simple DOT (damage over time) state using `<activeSkill>` ABS parameter
+<img width="838" alt="2023-01-17_0-51-44" src="https://user-images.githubusercontent.com/17162746/212771141-cdfb6c9b-b781-4963-b6f9-b3919b1f8d33.png">
+
+⚠️ More examples for `activeSkill` you can find in Demo Project, map Active State (ID 34) 🗺️
 
 ---
 
