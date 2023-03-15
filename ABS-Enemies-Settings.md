@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.6 and above
+⚠️ Information actual for version 0.8.8 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -34,6 +34,8 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<weaponMotionType:X>` | [Weapon Motion Type](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapons-Motions) for skills with Weapon Motions. 0 - nothing ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/ABSZ_WeapMotionForEnemies.gif)| - | 0
 | `<lootDropOnDeath:Z>` | Auto Loot (from Database `Drop Items` and `Gold`) Drop on Death (require [Extended Loot](https://kdworkshop.net/plugins/extended-loot/) plugin) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDrop.gif) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_AutoVisualDropItems.png) | | 1
 | `<heavy:E>` | If 1 this enemy can't be moved by `Impulse` skills | | 0
+| `<bonusOnDeadIds:X,...>` | [After death bonuses](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemies-after-death-bonuses-(flying-bonuses)) | Bonuses IDs | -
+
 
 ### Visual Group
 
@@ -60,6 +62,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<inBattleMoveData:X, X, X, Z>` | In battle moving settings | Min Dist to target, Frequency, Speed, Is Can make random move? | 1, 3, 3, 0
 | `<noMoveInBattle:E>` | If 1 - enemy can't moving during battle (always stay still during battle) |  | 0
 | `<noApproach:E>` | If 1 - enemy can't approach target during battle (will moving only as Event moving type configurated) |  | 0
+| `<teleportDistIn:E>` | See [Enemy teleport ability settings](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemies-Teleport-Ability) |  | 0
 
 
 ### Other Group
@@ -75,6 +78,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<label: S>` | label for quick pick (for script calls) this enemy on map via [uAPI script calls](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Script-calls-User-API#enemies) | Any single word (without spaces) | -
 | `<turnAction: A>` | Script action, called every 1 second | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<turnActionInBattle: A>` | Script action, called every 1 second when enemy in battle (have a target) | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `<saveHp: Z>` | If 1 - stores enemy HP value when leave the map and restores when returns to this map. Not works for spawned enemies. |  | 0
 
 # How configurate Enemy  
 
