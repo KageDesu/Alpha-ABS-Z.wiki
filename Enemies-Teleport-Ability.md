@@ -9,28 +9,28 @@
 Add for enemy next ABS Parameters:
 
 1. Teleport to target:
-<teleportDistIn:X>, where X - max teleport distance in map cells.  
+`<teleportDistIn:X>`, where X - max teleport distance in map cells.  
 Supports [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
 
 2. Teleport from target (when escaping):
-<teleportDistOut:X>, where X - max teleport distance in map cells  
+`<teleportDistOut:X>`, where X - max teleport distance in map cells  
 Supports [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
 
 3. Teleport execute chance:
-<teleportRate:X>, where X - chance from 0.1 to 1.0 _(default is 1)_  
+`<teleportRate:X>`, where X - chance from 0.1 to 1.0 _(default is 1)_  
 Supports [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
 
 4. Teleport cooldown time: _(time between each teleport usage)_
-<teleportDelay:X>, where X - time in seconds _(default is 3)_  
+`<teleportDelay:X>`, where X - time in seconds _(default is 3)_  
 Supports [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)  
 
 
 5. Teleport apply animation:
-<teleportStartAnim:X>, where X - animation ID from database
+`<teleportStartAnim:X>`, where X - animation ID from database
 
 6. Teleport completed animation (in destination point after teleport completes):
 
-<teleportEndAnim:X>, where X - animation ID from database
+`<teleportEndAnim:X>`, where X - animation ID from database
 
 You can use all this parameters together 
 
