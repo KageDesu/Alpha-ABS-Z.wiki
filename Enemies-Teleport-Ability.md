@@ -28,9 +28,7 @@ Supports [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-
 5. Teleport apply animation:
 `<teleportStartAnim:X>`, where X - animation ID from database
 
-6. Teleport completed animation (in destination point after teleport completes):
-
-`<teleportEndAnim:X>`, where X - animation ID from database
+6. Teleport completed animation (in destination point after teleport completes): `<teleportEndAnim:X>`, where X - animation ID from database
 
 You can use all this parameters together 
 
