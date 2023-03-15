@@ -25,7 +25,7 @@ This is list some features that I plan to implement in plugin in future.
 | Mini HP bars | ✔️ | - | New wiki page in development... |
 | Custom Fonts | ✔️ | - | - |
 | Custom UI Buttons | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/UI-Buttons-JSON-Configuration) |
-| Map Inventory | ✔️ | ✔️ | Optional. Will be added support of standalone [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) plugin |
+| Map Inventory | ✔️ | ✔️ | Optional. Will be added support for standalone [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) plugin |
 | Skill descriptions | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Skill-Information-Window-JSON-Configuration)
 | Visual Equipment | ❌ | ❌ | Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Hints for Events | ❌ | ❔  | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Hints-for-Events) |
@@ -44,7 +44,7 @@ This is list some features that I plan to implement in plugin in future.
 | AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Blood Splatter Effect (Low HP) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
 | Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
-| Defense Towers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) |
+| Defense Towers | ❌ | - | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) | Replaced by [Locators](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Locators)
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
 | Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
 | Landmines and Traps | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) |
