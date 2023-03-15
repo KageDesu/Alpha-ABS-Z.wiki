@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.7 and above  
+⚠️ Information actual for version 0.8.8 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -55,7 +55,7 @@ This is list some features that I plan to implement in plugin in future.
 | Outer Settings | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings) |
 | Party AI | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Party)
 | Summon System | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System)
-| Teleport Ability (enemies) | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Teleport-Ability)
+| Teleport Ability (enemies) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Teleport-Ability)
 
 
 ***
