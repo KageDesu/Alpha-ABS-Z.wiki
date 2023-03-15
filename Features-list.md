@@ -44,7 +44,7 @@ This is list some features that I plan to implement in plugin in future.
 | AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Blood Splatter Effect (Low HP) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
 | Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
-| Defense Towers | ❌ | - | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Towers) | Replaced by [Locators](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Locators)
+| Defense Towers | ❌ | ❌ | Replaced by [Locators](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Locators)
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
 | Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
 | Landmines and Traps | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) |
