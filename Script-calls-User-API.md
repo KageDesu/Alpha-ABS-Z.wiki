@@ -1,5 +1,4 @@
-⚠️ Information actual for version 0.8.7 and above  
-⚠️ Page is not complete yet...
+⚠️ Information actual for version 0.8.8 and above  
 
 ***
 
@@ -77,6 +76,8 @@ uAPI.gainExpForEnemyEv( EVENT_ID, IS_SHOW_NOTIFY );  //get experience for enemy 
 > IS_SHOW_NOTIFY - show popUp? true or false  
 > _Example:_ `uAPI.gainExpForEnemyDb(10, true);`
 
+⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
+
 ```csharp
 uAPI.getEnemyByLabel( LABEL );  //return first Game_Event object from Map by matching label ABS parameter
 uAPI.getEnemiesByLabel( LABEL );  //return all Game_Events objects (array) from Map by matching label ABS parameter
@@ -84,12 +85,15 @@ uAPI.getEnemiesByLabel( LABEL );  //return all Game_Events objects (array) from 
 
 > _Example:_ `uAPI.getEnemyByLabel("boss");` // returns Game_Event object with enemy that have ABS parameter `<label: boss>`
 
-```csharp
-uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character HP with PopUp text
-```
-> _Example:_ `uAPI.gainHpForBattler(8, -10, false)`// decrease HP by 10 for Enemy (event 8) and show's PopUp text above
 
-⚠️ Examples you can find in **Demo Project**, map `Exp` (ID 14)  🗺️ 
+```csharp
+uAPI.resetHpForEnemy( MAP_ID, EVENT_ID );  //reset stored HP for Event ID on MAP_ID
+
+// EVENT_ID can be 0 - then for all events on MAP_ID
+// MAP_ID can be 0 - then for all events on all maps (complete reset)
+```
+
+> _Example:_ `uAPI.resetHpForEnemy(4);` // reset stored HP value for ALL enemies on map with ID 4
 
 ### Skills
 
@@ -122,6 +126,25 @@ uAPI.showPopUpOnMap(X, Y, STYLE_ID, VALUE, IS_TEXT); // Show Pop Up Above Map Ce
 
 ```csharp
 uAPI.showPopUpOnScreen(X, Y, STYLE_ID, VALUE, IS_TEXT); // Show Pop Up On Screen (X, Y - in pixels)
+```
+
+### Other
+
+```csharp
+uAPI.gainExpForParty(VALUE); //gain experience for party with PopUp
+```
+
+```csharp
+uAPI.gainGoldForParty(VALUE); //gain gold for party with PopUp
+```
+
+```csharp
+uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character HP with PopUp text
+```
+> _Example:_ `uAPI.gainHpForBattler(8, -10, false)`// decrease HP by 10 for Enemy (event 8) and show's PopUp text above
+
+```csharp
+uAPI.gainMpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character MP with PopUp text
 ```
 
 ⚠️ Examples you can find in Demo Project, map uAPI (ID 5) 🗺️
