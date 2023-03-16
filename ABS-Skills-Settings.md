@@ -50,7 +50,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `homingProjectile:Z` | Only for projectiles. If 1 - projectile will follow target ![AABSZ_HomingProjectile](https://user-images.githubusercontent.com/17162746/212772868-8474d8e5-1a20-41dc-bcdc-0b184a56dd5a.gif) | - | 0
 | `swing:Z` | If 1 - damage multiple enemies by one hit. ⚠️ For melee skills only (`radius` <= 0). ![SwingSkill](https://user-images.githubusercontent.com/17162746/225476202-290a81bb-cf84-4947-a997-1c793314f1f6.gif) |  | 0
 | `swingKoef:E` | Swing damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
-| `teleport:Z` | If 1 - skill will teleport user to target point |  | 0
+| `teleport:Z` | If 1 - skill will teleport user to target point ![TeleportSkill](https://user-images.githubusercontent.com/17162746/225476807-84180ae4-c3f0-430a-b02a-3394f1ded262.gif) |  | 0
 | `teleportInAnim:X` | Teleport start animation (in start point) | Animation ID | 0
 | `teleportOutAnim:X` | Teleport end animation (in destination point) | Animation ID | 0
 
