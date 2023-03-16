@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.7 and above
+⚠️ Information actual for version 0.8.8 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -44,10 +44,15 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `pierce:E` | Pierce targets, only for projectile skills ![AABZ_Pierce](https://user-images.githubusercontent.com/17162746/201763266-1ae05aa5-b4bb-4b3a-99ef-b41dda3e12d1.gif) | max targets count | 0
 | `pierceContinues:Z` | If 1 - pierce same targets if projectile still in target ![AABZ_ContinuesPierce](https://user-images.githubusercontent.com/17162746/201763291-8cac89a1-2529-4b88-bb48-91f67e5d8cc8.gif) | - | 0
 | `explosive:E` | Extra damage in X radius area ![AABSZ_explosiveBase](https://user-images.githubusercontent.com/17162746/212772502-ac799812-9406-4cc6-9e42-008a9bb93c85.gif) | - | 0
-| `explosiveDmgKoef:E` | Damage coefficient from SKill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
+| `explosiveDmgKoef:E` | Damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
 | `explosiveDmgSkill:E` | Execute another ABS Skill on each target in affected area | Skill ID | 0
 | `multiProjectile:E` | Starts multiple projectiles. 1 - In 4 directions, 2 - In diagonal, 3 - 8 directions. | 1,2,3 | 0
 | `homingProjectile:Z` | Only for projectiles. If 1 - projectile will follow target ![AABSZ_HomingProjectile](https://user-images.githubusercontent.com/17162746/212772868-8474d8e5-1a20-41dc-bcdc-0b184a56dd5a.gif) | - | 0
+| `swing:Z` | If 1 - damage multiple enemies by one hit. ⚠️ For melee skills only (`radius` <= 0). ![SwingSkill](https://user-images.githubusercontent.com/17162746/225476202-290a81bb-cf84-4947-a997-1c793314f1f6.gif) |  | 0
+| `swingKoef:E` | Swing damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
+| `teleport:Z` | If 1 - skill will teleport user to target point |  | 0
+| `teleportInAnim:X` | Teleport start animation (in start point) | Animation ID | 0
+| `teleportOutAnim:X` | Teleport end animation (in destination point) | Animation ID | 0
 
 Examples for `reloadTime`:
 ```js
