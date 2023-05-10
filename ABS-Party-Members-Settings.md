@@ -87,7 +87,7 @@ activateActionId:434 //exactly! when playe performs skill with ID 434
 ---
 ### AI target select conditions
 
-`bestTarget1:S` - condition (S) for target choose, default is `any`  
+`bestTarget1:S` - condition (S) for target choice, default is `any`  
 
 Available values:  
 ```js
@@ -148,6 +148,89 @@ skillsPriority:310 //always try using skill with ID 310 first, then any others
 ```
 ```csharp
 skillsPriority:200,420 //always try using skill with ID 200 first, then skill 420 (if 200 can't be used right now, not enought mana for example), then any others
+```
+
+`bestTargetGroup:S` - condition (S) for single target choice from group (if more then one target meets `bestTargetX` condition). Default is empty (random target)  
+
+Available values:  
+```js
+nearest //nearest to this ally
+further //further from this ally
+weakest //have lowest ATK
+strongest //have higher ATK
+lowHp // enemy with lowest HP value
+highHp // enemy with higher HP value
+nearestToPlayer // nearest to player
+furtherFromPlayer // further from player
+```
+
+_Examples:_
+```csharp
+bestTargetGroup:strongest
+```
+
+---
+### AI support conditions
+
+If you want AI also give player some support (heal or buffs) you can configurate this parameters
+
+`supportInPriority:Z` - 1 - support target will be always in priority. 0 - this ally will choice between attack enemy or support player.
+Default is 0.
+
+`supportSkills:X,X,...` - support skills and using skills priority list. Default is empty (ally can't support at all).
+
+ℹ️ Not skills chain, but priority for selection when all conditions for using skill is met (enought mana, distance and ect...)
+⚠️ You should set at least one support skill IF YOU WANT ALLY WILL BE ABLE TO SUPPORTS PLAYER.
+
+
+
+`bestHelp1:S` - condition (S) for target choice for support, default is `none` (ally don't allow supports)  
+
+Available values:  
+```js
+// ℹ️ ally means party member (include player) and ABS Event with same TeamID
+
+any //any ally (include player)
+none //this ally don't allow supports (default)
+damaged //ally (include player) that have less then 100% HP
+full //ally (include player) with 100% HP
+player
+ally //other ally (not include player)
+self // only self
+other // other ally (include player), but not self
+lowHp //any ally with low HP ( < 20%)
+partyMember // only party member ally (not include player)
+condition // custom user condition
+```
+ℹ️ You can use `|` (or) and `&` (and) for combine conditions
+
+_Examples:_
+```csharp
+bestHelp1:player|lowHp
+```
+```csharp
+bestHelp1:damaged
+```
+`bestHelp2:S` and `bestHelp3:S` - same but they have a lower priority of choice.  
+They are taken into account if the previous condition is not met.  
+
+_Examples:_
+```csharp
+//Try support player when he have < 20% hp
+bestHelp1:player&lowHp
+//If condition is not met, try support any ally with < 20% hp
+bestHelp2:lowHp
+//If second condition not met also, then select target for support by user condition
+bestHelp3:condition
+```
+
+`helpCondition:S` - extra condition body expression, if you have `condition` for `bestHelpX:S`  
+ℹ️ You can use `a` for refer to this Ally battler or `b` for refer to Player's battler or `t` for refer to the Enemy battler
+
+Examples:
+```csharp
+bestHelp1:player&condition //player with condition
+helpCondition:t.isStateAffected(3) //if have state with ID 3
 ```
 
 ---
