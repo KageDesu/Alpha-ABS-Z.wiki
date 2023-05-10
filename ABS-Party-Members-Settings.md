@@ -1,4 +1,5 @@
-⚠️ Information actual for version 0.8.9 and above
+⚠️ Information actual for version 0.8.9 and above  
+⚠️ ABS Party Members AI system still in development and not flawless
 
 ABS Party Member (next `ally`) - it's party member that will be controlled by AI, it can fight and moving on his own
 
@@ -10,7 +11,7 @@ In Alpha ABS Z all ABS party members parameters should be in Note section in blo
 
 If you want activate AI for party member and use all default parameters, just add `<ABS>` to Note  
 
-⚠️ All parameters is optional, if parameter is not specified, used default value
+ℹ️ All parameters is optional, if parameter is not specified, used default value
 
 **Examples**
 
@@ -36,7 +37,59 @@ inBattleMoveData:2, 3, 3, 0
 </ABS>
 ```
 
+# Behaviour Settings
 
+### AI activation condition
+
+`activateWhen:S` - activate AI when certain condition (S) is valid, deafult is `seeEnemy`  
+
+Available values:  
+```js
+seeEnemy //when ally sees enemy
+gotDamage //when ally got any damage
+playerGotDamage //when player got any damage
+playerInDanger //when any enemy targeting player
+playerAttacksSomeone // when player attacks someone
+playerAction // when player use certain skill (even without damage or target)
+condition // custom user condition
+```
+
+ℹ️ You can use `|` (or) and `&` (and) for combine conditions
+
+_Examples:_
+```csharp
+activateWhen:playerGotDamage
+```
+```csharp
+activateWhen:playerInDanger|playerGotDamage
+```
+```csharp
+activateWhen:playerInDanger&playerGotDamage&seeEnemy
+```
+
+`extraActivateCond:S` - extra condition body expression, if you have `condition` for `activateWhen:S`  
+ℹ️ You can use `a` for refer to this Ally battler or `b` for refer to Player's battler
+
+Examples:
+```csharp
+activateWhen:seeEnemy&condition //see enemy AND condition (below)
+extraActivateCond:a.hpRate() < 0.5 //when ally have less then 50% HP
+```
+   
+`activateActionId:X` - specified player skill ID, if you have `playerAction` for `activateWhen:S`  
+
+Examples:
+```csharp
+activateWhen:playerAction //when player performs action (skill)
+activateActionId:434 //exactly! when playe performs skill with ID 434
+```
+
+---
+### AI target select conditions
+
+
+
+---
 # ABS Parameters Table  
 
 ```js
@@ -48,10 +101,6 @@ inBattleMoveData:2, 3, 3, 0
 ```
 
 How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Extended-Values)
-
-### Behaviour Group
-
----
 
 ### Main Group
 
