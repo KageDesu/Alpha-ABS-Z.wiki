@@ -31,7 +31,7 @@ bestTarget1:playerOpponent
 bestTarget2:any
 bestTargetGroup:further
 supportInPriority:1
-supportSkills:310 //Skill with ID 310 should be learned!
+supportSkills:310
 bestHelp1:lowHp
 inBattleMoveData:2, 3, 3, 0
 </ABS>
@@ -87,7 +87,68 @@ activateActionId:434 //exactly! when playe performs skill with ID 434
 ---
 ### AI target select conditions
 
+`bestTarget1:S` - condition (S) for target choose, default is `any`  
 
+Available values:  
+```js
+any
+none //this ally can't attack anyone
+damaged //enemy that have less then 100% HP
+full //enemy with 100% HP
+playerTarget // last enemy that been attacked by player
+playerOpponent // enemy that attacks player (have player as target)
+notMyOpponent // any enemy that not have this ally as target
+myOpponent // any enemy that have this ally as target
+condition // custom user condition
+```
+
+ℹ️ You can use `|` (or) and `&` (and) for combine conditions
+
+_Examples:_
+```csharp
+bestTarget1:playerTarget|damaged
+```
+```csharp
+bestTarget1:full
+```
+
+`bestTarget2:S` and `bestTarget3:S` - same but they have a lower priority of choice.  
+They are taken into account if the previous condition is not met.  
+
+_Examples:_
+```csharp
+//Try select any damaged enemy
+bestTarget1:damaged
+//If not have any damaged enemy, then select any, but not my opponent.
+bestTarget2:notMyOpponent
+//If second condition not met also, then select any enemy.
+bestTarget3:any
+```
+
+`extraTargetCond:S` - extra condition body expression, if you have `condition` for `bestTargetX:S`  
+ℹ️ You can use `a` for refer to this Ally battler or `b` for refer to Player's battler or `t` for refer to the Enemy battler
+
+Examples:
+```csharp
+bestTarget1:condition //see enemy AND condition (below)
+extraTargetCond:t.hpRate() < 0.2 //when enemy have less then 20% HP
+```
+
+`bestTarRefreshTime:X` - time in frames (60 = 1 second) for refresh best target choice. Default is 60.
+Even if Ally selected best target, after `bestTarRefreshTime` frame he will try select another target by all conditions.
+ℹ️ You can set higher value for allow ally keep and attack selected target as long as possible and don't mind about other enemies
+
+`skillsPriority:X,X,...` - using skills priority list. Optional. Default is empty (not any priority).
+
+ℹ️ Not skills chain, but priority for selection when all conditions for using skill is met (enought mana, distance and ect...)
+
+Examples:
+```csharp
+skillsPriority:310 //always try using skill with ID 310 first, then any others
+```
+```csharp
+skillsPriority:200,420 //always try using skill with ID 200 first, then skill 420 (if 200 can't be used right now, not enought mana for example), then any others
+```
 
 ---
 # ABS Parameters Table  
