@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.8 and above
+⚠️ Information actual for version 0.9 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -127,7 +127,7 @@ extraAnimation:MeteorRain(19,3)
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `animaXAction:S` | [AnimaX](https://kdworkshop.net/plugins/animax/) plugin action for character when use skill, for more info read [this](https://github.com/KageDesu/Alpha-ABS/wiki/AnimaX---ABS-Animation-System#create-custom-actions-for-skills) | Action Name | -
-| `actionStartDelay:X` | From 0 to 60 (max). Delay after skill animation `animaXAction` starts and before skill executed | in frames (60 = 1 second) | 0
+| `actionStartDelay:X` | From 0 to X. Delay after skill animation `animaXAction` starts and before skill executed. Recommended not more then 60. | in frames (60 = 1 second) | 0
 
 Example `actionStartDelay:0`  
 
@@ -144,7 +144,8 @@ Example `actionStartDelay:30`
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `hideOutsideABS:Z` | if 1 - skill will be hided in default battle system, only can be used on map in ABS mode | - | 0
-| `onHit:A` | Script called when skill hit target | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
-| `onStart:A` | Script called when skill executed | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `onHit:A` | Script called (relaitve target) when skill hit target | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `onStart:A` | Script called (relative skill user) when skill executed | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
+| `onDone:A` | Script called (relative skill user) when skill ends | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `ssImg:S` | Image that will be using istead icon in Skill Slot ![AABSZ_ssimg_short](https://user-images.githubusercontent.com/17162746/165171270-2e28739d-8372-461e-aec3-5f854ce27d73.png) | image name from 📁 img/Alpha/ | -
 
