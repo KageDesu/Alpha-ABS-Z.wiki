@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.7 and above
+⚠️ Information actual for version 0.9 and above
 
 ## Buffs and Debuffs
 
@@ -48,6 +48,15 @@ Since update 0.7 you can use State **[SV] Overlay** animation
 ![AABSZ_StateOverlay1](https://user-images.githubusercontent.com/17162746/180620355-f2f31e06-8616-43e0-b561-4dd09ef706fb.gif)
 
 ![AABSZ_StateOverlay2](https://user-images.githubusercontent.com/17162746/180620359-6045d073-b9ac-4222-9763-e5315b5f4936.gif)
+
+---
+
+## Custom Overlay
+
+Since update 0.9 you can add notetag `<svOverlay:NAME>` for use custom image (from img/pictures folder) as overlay
+_Image should be 768 x 96 and have 8 frames (96 x 96)_
+
+![stateOverlay](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/5453fa76-efca-4497-b306-37267cccba97)
 
 
 ---
