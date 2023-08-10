@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above
+⚠️ Information actual for version 0.9 and above
 
 ABS Script Actions (SActions) - it's shorcuts for some script calls, used in ABS paramters for create extra behaviour and actions.  
 
@@ -35,6 +35,8 @@ You can find examples in Demo Project, see map `SActions`
 | Play SE sound | se_NAME, se_NAME_VOLUME_PITCH | se_Bell1, se_Bell1_90_100
 | Play Balloon Icon | ba_NUMBER, ba_NUMBER_EVID | ba_1, ba_1_4 (4 - Event ID on map)
 | Execute [Global Skill](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Global-Skills)| es_OWNER_TEAM_SKILL, es_OWNER_TEAM_SKILL_X_Y, es_OWNER_TEAM_SKILL_CHARID | es_0_-1_303 (on self X, Y), es_0_0_304_10_20 (10, 20 - X,Y on Map), es_0_1_300_0 (0 - on Player)
+| Play AnimaX Action | ax_NAME, ax_NAME_EVID| ax_Attack, ax_Attack_34 (34 - Event ID on map). Event should have AnimaX definition
+| Add state | as_STATEID, as_STATEID_EVID | as_43, as_43_11 (43 - state ID, 11 - Event ID on map)
 
 
 
