@@ -13,6 +13,7 @@ Copy next files and folders from `Demo Project` to your project:
 - 📁folder img\Alpha
 - 📁folder fonts\
 - 📁folder img\charactersAA _(optional)_
+- 📁folder data\AABSZ
 - js\plugins\Alpha_ABSZ.js
 - js\plugins\PKD_AnimaX_MZ.js _(optional)_
 
