@@ -34,7 +34,7 @@ This is list some features that I plan to implement in plugin in future.
 | Fog of War | ✔️ | ✔️ | Optional. Standalone [Fog Of War plugin](https://kdworkshop.net/plugins/fog-of-war/) support |
 | Full Gamepad support | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad) |
 | Second Battle System | ✔️ | - | In Alpha ABS Z you can start default battle in any time |
-| Enemy Vision | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) |
+| Enemy Vision | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) |
 | Enemies Editor | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemies-Editor) |
 | Extra Target Info | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Extra-Target-Event-Info) |
 | Map Skill Window | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Skills-Window) |
@@ -42,20 +42,20 @@ This is list some features that I plan to implement in plugin in future.
 | Links in Messages | ✔️ | - | Optional. Available as [standalone plugin](https://kdworkshop.net/plugins/help-in-messages/) support |
 | Absorb Barriers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) |
 | AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
-| Blood Splatter Effect (Low HP) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/BloodSplatter-Effect-(Low-HP)) |
+| Blood Splatter Effect (Low HP) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/BloodSplatter-Effect-(Low-HP)) |
 | Defense Stance (Shield Block) | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block)) |
 | Defense Towers | ❌ | ❌ | Replaced by [Locators](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Locators)
 | Enemy Level System | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) |
-| Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning) |
+| Enemy Spawning | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Spawning) |
 | Landmines and Traps | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) |
-| Map Encounters | ✔️ | - | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters) |
+| Map Encounters | ✔️ | - | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Map-Encounters) |
 | Motion System (1 and 2) | ❌ | ❌ | Deprecated. Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Firearms | ❌ | ✔️ | Supports for modern firearm weapons (rifles, smgs, rocket launchers) with different magazine sizes |
-| Ammunition | ✔️ | ✔️ | Supports for ammunition for certain weapons (like Bows) |
+| Ammunition | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Weapon-Extensions-(ammunition)) |
 | Outer Settings | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings) |
-| Party AI | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Party)
+| Party AI | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Party-Members-Settings)
 | Summon System | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System)
-| Teleport Ability (enemies) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Teleport-Ability)
+| Teleport Ability (enemies) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemies-Teleport-Ability)
 
 
 ***
