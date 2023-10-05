@@ -38,7 +38,7 @@ This is list some features that I plan to implement in plugin in future.
 | Enemies Editor | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemies-Editor) |
 | Extra Target Info | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Extra-Target-Event-Info) |
 | Map Skill Window | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Skills-Window) |
-| Map Status Window | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Status-Window) |
+| Map Status Window | ✔️ | ✔️ | Optional. Standalone [Equipment Window plugin](https://kdworkshop.net/plugins/equipment-window/) support |
 | Links in Messages | ✔️ | - | Optional. Available as [standalone plugin](https://kdworkshop.net/plugins/help-in-messages/) support |
 | Absorb Barriers | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) |
 | AnimaX | ✔️ | - | Optional. Standalone [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
