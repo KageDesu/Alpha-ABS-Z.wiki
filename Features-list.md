@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.8 and above  
+⚠️ Information actual for version 0.9 and above  
 ⚠️ Page is not complete...
 
 This is list some features that I plan to implement in plugin in future.
@@ -51,9 +51,9 @@ This is list some features that I plan to implement in plugin in future.
 | Map Encounters | ✔️ | - | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters) |
 | Motion System (1 and 2) | ❌ | ❌ | Deprecated. Replaced by [AnimaX plugin](https://kdworkshop.net/plugins/animax/) support |
 | Firearms | ❌ | ✔️ | Supports for modern firearm weapons (rifles, smgs, rocket launchers) with different magazine sizes |
-| Ammunition | ❌ | ✔️ | Supports for ammunition for certain weapons (like Bows) |
+| Ammunition | ✔️ | ✔️ | Supports for ammunition for certain weapons (like Bows) |
 | Outer Settings | ❌ | ❔ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings) |
-| Party AI | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Party)
+| Party AI | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Party)
 | Summon System | ❌ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System)
 | Teleport Ability (enemies) | ✔️ | ✔️ | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Teleport-Ability)
 
