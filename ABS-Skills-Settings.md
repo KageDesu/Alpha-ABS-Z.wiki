@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9 and above
+⚠️ Information actual for version 0.9.1 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -46,7 +46,8 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `explosive:E` | Extra damage in X radius area ![AABSZ_explosiveBase](https://user-images.githubusercontent.com/17162746/212772502-ac799812-9406-4cc6-9e42-008a9bb93c85.gif) | - | 0
 | `explosiveDmgKoef:E` | Damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
 | `explosiveDmgSkill:E` | Execute another ABS Skill on each target in affected area | Skill ID | 0
-| `multiProjectile:E` | Starts multiple projectiles. 1 - In 4 directions, 2 - In diagonal, 3 - 8 directions. | 1,2,3 | 0
+| `multiProjectile:E` | Starts multiple projectiles. 1 - In 4 directions, 2 - In diagonal, 3 - 8 directions. 4 - custom directions from `customProjDirs` | 1,2,3,4 | 0
+| `customProjDirs:X,X,...` | Custom directions for multiple projectile (See above). ![customProjDirs](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/49b5581e-e8da-4825-8ed8-965e288aa17b). Example: ![customProjDirs_absParam](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/ec895d54-7ac7-4bcb-aaf8-22324582acd2) | 1,2,3,4,6,7,8,9 | -
 | `homingProjectile:Z` | Only for projectiles. If 1 - projectile will follow target ![AABSZ_HomingProjectile](https://user-images.githubusercontent.com/17162746/212772868-8474d8e5-1a20-41dc-bcdc-0b184a56dd5a.gif) | - | 0
 | `swing:Z` | If 1 - damage multiple enemies by one hit. ⚠️ For melee skills only (`radius` <= 0). ![SwingSkill](https://user-images.githubusercontent.com/17162746/225476202-290a81bb-cf84-4947-a997-1c793314f1f6.gif) |  | 0
 | `swingKoef:E` | Swing damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
@@ -86,6 +87,7 @@ Examples for `multiProjectile`:
 | `selectorImg:S` | Select zone image for this skill ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_RadiusSelectImage(Selector).png). _Can be empty, then will be colored (selectorColor) square_ ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_NoSelectorImage.png) | filename from Pictures folder | -
 | `selectorOpacity:X` | Select zone image opacity level | 0 - 255 | 220
 | `skillImg:S` | Image for projectiles skills ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_SkillImage.png). File naming rules see below.  | file name from Pictures folder | -
+| `noRotationImage:Z` | Set 1 for disable projectile skill image rotation (facing fly direction) | - | 0
 | `hitOffset:X` | Hit box size for projectile skill image | in pixels | 28
 | `hitAnimationId:E` | Extra skill hit animation on map, if > 0 replace `Animation` from Database ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_HitAnimationDBReplace.png). Use this if you want that skill have different animation on map and in default battle | Animation ID | 0
 | `noContact:Z` | For projectile skills. if 1 - skill executed always (like when range is out) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_1.gif), if 0 - only when reach target (point) ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/Skill_NoContact_0.gif) | - | 0
