@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.8 and above  
+⚠️ Information actual for version 0.9.2 and above  
 
 ***
 
@@ -146,6 +146,13 @@ uAPI.gainHpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character HP w
 ```csharp
 uAPI.gainMpForBattler(CHAR_ID, VALUE, IS_CRIT); //change enemy or character MP with PopUp text
 ```
+
+```csharp
+uAPI.makePlayerDodge(IS_FORCE); //make player dodge action, if IS_FORCE `true` - without any check
+```
+
+> _Example:_ `uAPI.makePlayerDodge(false)`// make player dodge action when it's ready (and can perform it)  
+
 
 ⚠️ Examples you can find in Demo Project, map uAPI (ID 5) 🗺️
 
