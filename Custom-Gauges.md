@@ -1,0 +1,55 @@
+⚠️ Information actual for version 0.9.2 and above
+
+![custom_gauge_example](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/188e5ce5-73e3-49ea-aeec-fb91a4f4c727)
+
+You can create custom gauges on screen. For example, it's can be used for make some boss HP gauge or for some variables.
+Gauge can be global (visible on all maps), binded to ceratin map, binded to enemy (or event), show enemy HP or value of any variable.
+
+---
+
+### 1. You should add custom gauge visual config via Plugin Parameter `Custom Gagues`
+
+![Custom Gauges PP](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/d4d5e276-81f3-4f20-8c7b-90003071b32a)
+
+### 2. Add gauge to game via Script calls
+
+#### Create gauge for variable value
+
+```csharp
+uAPI.addCustomGaugeForVariable(GAUGE_ID, VARIABLE_ID, BINDED_EVENT_ID, X, Y, IS_GLOBAL);
+```
+
+Where:  
+`GAUGE_ID` - ID from gauge visual config in Plugin Parameter `Custom Gauges`   
+`VARIABLE_ID` - variable Id for Gauge value, should be from 0 to 100 (%)  
+`BINDED_EVENT_ID` - 0 - player, X - event ID, -1 (or null) - screen  
+`X,Y` - offset in pixels, or certain position on screen if (`BINDED_EVENT_ID` is -1)  
+`IS_GLOBAL` - if true - then this gauge will be visible on all maps, be sure is `BINDED_EVENT_ID` not set to certain event exists only on current map  
+
+Example:  
+uAPI.addCustomGaugeForVariable("myTestGauge", 1, 0, 100, 200, true); // global gauge on screen in position 100, 200 that show value of variable 1
+
+#### Create gauge for ABS enemy  
+
+```csharp
+uAPI.addCustomGaugeForEnemy(GAUGE_ID, ENEMY_EVENT_ID, BINDED_EVENT_ID, X, Y);
+```
+Where:  
+All same as above, but  
+`ENEMY_EVENT_ID` - enemy event ID, gague will show this enemy HP Rate.  
+  
+⚠️ When enemy is died (HP <= 0), gauge will dissaper automatically!
+
+---
+
+### 3. Removing added Gauges
+
+- Remove Gauge (added for variable)  
+```csharp
+uAPI.removeVariableCustomGauge(VARIABLE_ID);`
+```
+
+- Remove Gauge (added for enemy)  
+```csharp
+uAPI.removeEnemyCustomGauge(ENEMY_EVENT_ID);
+```
