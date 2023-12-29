@@ -23,8 +23,8 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<onDeath:A>` | script action, called when enemy is die | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<noPassVisionRegions:X,...>` | regions ID through which this enemy will not see ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_VisionRestrictionForEnemies.png) | region ID's separated by comma | -
 | `<noPassVisionTerrains:X,...>` | terraing TAGS through which this enemy will not see | terrains Tag's separated by comma (1-7) | -
-| `<tVisor:X>` | see [ENemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
-| `<sideVisor:X>` | see [ENemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
+| `<tVisor:X>` | see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
+| `<sideVisor:X>` | see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
 | `<notAgressive:Z>` | the enemy will not attack anyone until he himself is attacked, by default is 0 (attack as see) | - | 0
 
 
