@@ -2,6 +2,8 @@
 
 You can setup auto battle music. That music will starts when player engane in battle and automatically ends after. The main feature of this mode is that the music playing earlier (default map BGM) will be replays from the previous position (not from start again), which allows you to create a smooth music change
 
+---
+
 Plugin parameter `Battle Auto BGM` allows you setup default sound when player engage in any fight.
 If you don't want that feature, just leave `Name` field empty (not set any music)  
 
