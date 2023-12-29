@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8.8 and above
+⚠️ Information actual for version 0.9.2 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -23,6 +23,10 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<onDeath:A>` | script action, called when enemy is die | [Script action](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Script-Actions-(SAction)) | -
 | `<noPassVisionRegions:X,...>` | regions ID through which this enemy will not see ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AABSZ_VisionRestrictionForEnemies.png) | region ID's separated by comma | -
 | `<noPassVisionTerrains:X,...>` | terraing TAGS through which this enemy will not see | terrains Tag's separated by comma (1-7) | -
+| `<tVisor:X>` | see [ENemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
+| `<sideVisor:X>` | see [ENemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
+| `<notAgressive:Z>` | the enemy will not attack anyone until he himself is attacked, by default is 0 (attack as see) | - | 0
+
 
 ### Map Group
 
@@ -46,6 +50,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<faceIndex:X>` | face index on face image for portrait UI |   | 0
 | `<miniHpGaugeStyle:S>` | Enemy map HP gauge style | Style ID defined in Plugin Parameter ![2022-04-09_18-36-06](https://user-images.githubusercontent.com/17162746/162580916-3c71022a-3b25-4c01-9f42-a833b0f6070a.png) | -
 | `<miniHPGaugeOffset:X, X>` | Map HP gauge extra offset | in pixels | 0, 0
+| `<damagePopUpYOffset:X>` | Damage popup offset by Y (negative value -> higher above enemy head), 0 - default value | in pixels | 0
 
 ### Animation Group
 
