@@ -10,6 +10,9 @@ Gauge can be global (visible on all maps), binded to ceratin map, binded to enem
 ### 1. You should add custom gauge visual config via Plugin Parameter `Custom Gagues`
 
 ![Custom Gauges PP](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/d4d5e276-81f3-4f20-8c7b-90003071b32a)
+![Snag_3a2547b6](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/e28ccd6b-d18e-49e9-b54b-631b562e5fcf)
+
+
 
 ### 2. Add gauge to game via Script calls
 
@@ -39,6 +42,9 @@ All same as above, but
 `ENEMY_EVENT_ID` - enemy event ID, gague will show this enemy HP Rate.  
   
 ⚠️ When enemy is died (HP <= 0), gauge will dissaper automatically!
+
+![Snag_3a25a18e](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/b22e3b42-d502-4fbf-b455-995a84eff4a3)
+
 
 ---
 
