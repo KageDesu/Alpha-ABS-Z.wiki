@@ -15,6 +15,14 @@ _(you can download Demo project for many examples)_
 
 Also, check Alpha ABS Z plugin [features list](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Features-list)
 
+## Guides
+
+You can find a list with all the guides on the right side of the site, section `Pages`.  
+You can see more guides, if click `Show more pages...`
+
+![Wiki More Pages](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/ca78f77e-35ef-47c1-a287-cefd1bbc1d8a)
+
+
 ***
 
 👍 If you like this plugin, please [support author](https://www.patreon.com/KageDesu) and get Extra features  
