@@ -26,8 +26,6 @@ Colors:
 You can change keyboard key, editing Plugin Parameter `Show/Hide collisions layer`
 ⚠️ I recommended set nothing (empty) in this parameter value before deploy game for players.
 
-
-
 ## 3. Setup colliders for Events
 
 ## 4. Setup collider for Characters
