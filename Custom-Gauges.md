@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.2 and above
+⚠️ Information actual for version 0.9.3 and above
 
 ![custom_gauge_example](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/188e5ce5-73e3-49ea-aeec-fb91a4f4c727)
 
@@ -59,3 +59,18 @@ uAPI.removeVariableCustomGauge(VARIABLE_ID);`
 ```csharp
 uAPI.removeEnemyCustomGauge(ENEMY_EVENT_ID);
 ```
+
+---
+
+### 4. Caption
+
+After update 0.9.3 custom gauges supports caption text, see `Caption` plugin parameter in Gauge settings
+
+![Custom Gauge Caption Text](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/f56e046a-d0db-4be9-b80d-110d71fb24ff)
+
+In `Format` field:  
+- Value `$1` will be replaced by current value
+- Value `$2` will be replaced by max value
+- Value `$3` will be replaced by rate in %
+
+Example: `Health: $3 %`
