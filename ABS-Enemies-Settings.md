@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.2 and above
+⚠️ Information actual for version 0.9.3 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -26,7 +26,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<tVisor:X>` | see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
 | `<sideVisor:X>` | see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Vision) | 0
 | `<notAgressive:Z>` | the enemy will not attack anyone until he himself is attacked, by default is 0 (attack as see) | - | 0
-
+| `<activeOutOfScreen:Z>` | process the logic of the enemy AI if it is off-screen. | - | 0
 
 ### Map Group
 
