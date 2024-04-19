@@ -63,7 +63,11 @@ You can setup colliders for regions or terrain tags, via Plugin Parameters
 
 ### 5.1 Colliders for Terrain Tags
 
+See Plugin Parameter `Terrain Tags auto colliders`  
+
 ### 5.2 Colliders for Regions
+
+See Plugin Parameter `Regions auto colliders`  
 
 ## 6. Setup collider for Projectile (skill)
 
