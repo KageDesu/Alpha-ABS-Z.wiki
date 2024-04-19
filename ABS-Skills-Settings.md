@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.1 and above
+⚠️ Information actual for version 0.9.3 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -48,6 +48,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `explosiveDmgSkill:E` | Execute another ABS Skill on each target in affected area | Skill ID | 0
 | `multiProjectile:E` | Starts multiple projectiles. 1 - In 4 directions, 2 - In diagonal, 3 - 8 directions. 4 - custom directions from `customProjDirs` | 1,2,3,4 | 0
 | `customProjDirs:X,X,...` | Custom directions for multiple projectile (See above). ![customProjDirs](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/49b5581e-e8da-4825-8ed8-965e288aa17b). Example: ![customProjDirs_absParam](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/ec895d54-7ac7-4bcb-aaf8-22324582acd2) | 1,2,3,4,6,7,8,9 | -
+| `fixProjWithCharDir:Z` | If 1 - fix multiple projectile direction with character direction ![fixProjWithCharDir](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/ae31ccaf-2e96-40ea-9ff1-111ac5f7204d) | - | 1
 | `homingProjectile:Z` | Only for projectiles. If 1 - projectile will follow target ![AABSZ_HomingProjectile](https://user-images.githubusercontent.com/17162746/212772868-8474d8e5-1a20-41dc-bcdc-0b184a56dd5a.gif) | - | 0
 | `swing:Z` | If 1 - damage multiple enemies by one hit. ⚠️ For melee skills only (`radius` <= 0). ![SwingSkill](https://user-images.githubusercontent.com/17162746/225476202-290a81bb-cf84-4947-a997-1c793314f1f6.gif) |  | 0
 | `swingKoef:E` | Swing damage coefficient from Skill damage, 1 - 100%, 0.5 - 50% | From 0 to 1 | 1
@@ -101,6 +102,7 @@ Examples for `multiProjectile`:
 | `extraAnimationOX:X` | Extra animation offset by X | in pixels | 0
 | `extraAnimationOY:X` | Extra animation offset by Y | in pixels | 0
 | `extraAnimationSE:S` | Extra animtion sound effect | SE filename | -
+| `keepOutScreen:Z` | If 1 - projectile will continue fly when out of screen | - | 0
 
 
 #### Projectile skill and Extra animations image filename rule
