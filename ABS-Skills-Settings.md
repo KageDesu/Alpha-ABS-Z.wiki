@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.3 and above
+⚠️ Information actual for version 0.9.4 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -55,6 +55,15 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `teleport:Z` | If 1 - skill will teleport user to target point ![TeleportSkill](https://user-images.githubusercontent.com/17162746/225476807-84180ae4-c3f0-430a-b02a-3394f1ded262.gif) |  | 0
 | `teleportInAnim:X` | Teleport start animation (in start point) | Animation ID | 0
 | `teleportOutAnim:X` | Teleport end animation (in destination point) | Animation ID | 0
+| `castingTime:E` | Skill casting (preparing) time. 0 - not casting. | In seconds | 0
+| `castingAnimation:S` | [Optional] AnimaX casting animation (will be looped) | AnimaX Action Name | ""
+| `castingDelayWhenHit:X` | Add extra casting time if the character is damaged during the process | In seconds | 0
+| `castingStopWhenHit:Z` | If 1 - Abort casting if the character is damaged during the process | - | 0
+| `onCastingStartCE:X` | Common Event called when start casting | Common Event ID | 0
+| `onCastingCompletedCE:X` | Common Event called when complete casting | Common Event ID | 0
+| `onCastingAbortedCE:X` | Common Event called when abort casting) | Common Event ID | 0
+| `castingRotation:Z` | Only for player. If 1 - player will rotate toward cursor while casting | - | 1
+| `castingSE:S` | Casting start sound. Not looped. Automatically stops if casting is aborted (or finished) | SE file name | ""
 
 Examples for `reloadTime`:
 ```js
@@ -74,7 +83,6 @@ Examples for `multiProjectile`:
 ![AABSZ_MultiProj3](https://user-images.githubusercontent.com/17162746/212773076-2a0f2b6a-258e-4c2a-8058-5b7139f3dc34.gif)  
   
 
-  
 ***
 
 
