@@ -55,7 +55,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 | `teleport:Z` | If 1 - skill will teleport user to target point ![TeleportSkill](https://user-images.githubusercontent.com/17162746/225476807-84180ae4-c3f0-430a-b02a-3394f1ded262.gif) |  | 0
 | `teleportInAnim:X` | Teleport start animation (in start point) | Animation ID | 0
 | `teleportOutAnim:X` | Teleport end animation (in destination point) | Animation ID | 0
-| `castingTime:E` | Skill casting (preparing) time. 0 - not casting. | In seconds | 0
+| `castingTime:E` | Skill casting (preparing) time. 0 - not casting. Casting progress gauge is [NUI](https://docs.google.com/document/d/15pIz7yUdYbrH57V_URLJZ3miGs01BwuH0uGYOgNLx3w/edit#heading=h.4rs52h26kxwx) element and can be modified by editing `data\AABSZ\NUI_PlayerCastingProgressBar.json` file. | In seconds | 0
 | `castingAnimation:S` | [Optional] AnimaX casting animation (will be looped) | AnimaX Action Name | ""
 | `castingDelayWhenHit:X` | Add extra casting time if the character is damaged during the process | In seconds | 0
 | `castingStopWhenHit:Z` | If 1 - Abort casting if the character is damaged during the process | - | 0
