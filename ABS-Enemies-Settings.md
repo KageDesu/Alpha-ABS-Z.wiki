@@ -68,7 +68,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | `<noMoveInBattle:E>` | If 1 - enemy can't moving during battle (always stay still during battle) |  | 0
 | `<noApproach:E>` | If 1 - enemy can't approach target during battle (will moving only as Event moving type configurated) |  | 0
 | `<teleportDistIn:E>` | See [Enemy teleport ability settings](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemies-Teleport-Ability) |  | 0
-| `<smartPathRefreshTime:X>` | Delay between move path calculations. If the enemy is slower, it is recommended to set a large value, if it is faster | 20
+| `<smartPathRefreshTime:X>` | Delay between move path calculations. If the enemy is slower, it is recommended to set a large value, if it is faster | frames | 20
 
 ### Other Group
 
