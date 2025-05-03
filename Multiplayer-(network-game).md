@@ -39,7 +39,7 @@ You can Turn ON PvP mode (when player can damage antoher players)
 
 Where  `INFO_TYPE` can ge: actor, actorId, netId, actorName, playerName, playerIndex
 
-Example: `uAPI.getWhoKillMeInPvP("actorId", 1, 33);`  - set team ID 33 for player who play as Reid (actor with ID 1)  
+Example: `uAPI.setTeamIdFor("actorId", 1, 33);`  - set team ID 33 for player who play as Reid (actor with ID 1)  
 
 ⚠️ This three script calls are automatic synchronized
 
