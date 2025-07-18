@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.4 and above
+⚠️ Information actual for version 0.10.2 and above
 
 If you don't know how add enemy on map, read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -46,6 +46,7 @@ How use E type, read here: [Extended Value](https://github.com/KageDesu/Alpha-AB
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `<UIInfo:Z>` | Is show portrait UI when enemy is under cursor? ![](https://github.com/KageDesu/TestRepo/blob/master/ABSWIKI/AEP_UIInfo.png) | | 1
+| `<UIInfoStyle:S>` | Enemy Info Style Name | [Guide](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Info-(UI)) | default
 | `<faceName:S>` | image name for portrait UI | image name from img\faces  | -
 | `<faceIndex:X>` | face index on face image for portrait UI |   | 0
 | `<miniHpGaugeStyle:S>` | Enemy map HP gauge style | Style ID defined in Plugin Parameter ![2022-04-09_18-36-06](https://user-images.githubusercontent.com/17162746/162580916-3c71022a-3b25-4c01-9f42-a833b0f6070a.png) | -
