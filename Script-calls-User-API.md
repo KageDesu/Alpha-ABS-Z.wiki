@@ -38,6 +38,8 @@ uAPI.hideUI();
 uAPI.resetUserUISettings(); // reset all UI settings (changed via Editor or Script calls) to defaults (from Plugin Parameters)  
 ```
 
+⚠️ UI Editor is not available after update 0.10.3  
+
 ### Skill Panel
 
 ```csharp
