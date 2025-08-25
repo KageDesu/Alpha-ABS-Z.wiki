@@ -1,4 +1,7 @@
-⚠️ Information actual for version 0.9.3 and above
+⚠️ Information actual for version 0.9.3 - 0.10.2.
+
+⚠️ Since version 0.10.3 Custom Gauges is deprecated and replaced by the new [Player Gauges](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Player-Gauges-(UI)) system and new [Enemy Info](https://github.com/KageDesu/Alpha-ABS-Z/wiki/Enemy-Info-(UI)) system.
+
 
 ![custom_gauge_example](https://github.com/KageDesu/Alpha-ABS-Z/assets/17162746/188e5ce5-73e3-49ea-aeec-fb91a4f4c727)
 
