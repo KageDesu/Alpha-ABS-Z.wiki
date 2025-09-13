@@ -1,5 +1,7 @@
 ⚠️ Information actual for version 0.9.2 and above
 
+⚠️ For version 0.11 and above, check [extension guide](https://gist.github.com/KageDesu/5f8ba94405cb0e6dcce4c587360cf31f)
+
 You can setup auto battle music. That music will starts when player engane in battle and automatically ends after. The main feature of this mode is that the music playing earlier (default map BGM) will be replays from the previous position (not from start again), which allows you to create a smooth music change
 
 ---
