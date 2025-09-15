@@ -1,5 +1,9 @@
 ⚠️ Information actual for version 0.8.5 and above
 
+⚠️ For version 0.11 and above, check [extension guide](https://gist.github.com/KageDesu/f34e06bae239e333397b6294dd7b2fc6)
+
+---
+
 ![EncountersMz2](https://user-images.githubusercontent.com/17162746/194951690-cb858f67-7add-4de5-bc93-99c451d44ce1.gif)
 
 You can spawn enemies using default RPG Maker Map Encounters
