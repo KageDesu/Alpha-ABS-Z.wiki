@@ -1,5 +1,7 @@
 ⚠️ Information actual for version 0.8 and above
 
+⚠️ For version 0.11 and above, check [extension guide](https://gist.github.com/KageDesu/08fdc5bb5cd8496e933013edddf52bef)
+
 **You can make an event to perform a certain action when a certain target is in the detection area**  
 
 Locators can be added to any events and to ABS enemies  
