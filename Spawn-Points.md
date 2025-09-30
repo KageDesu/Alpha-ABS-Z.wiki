@@ -1,5 +1,7 @@
 ⚠️ Information actual for version 0.8 and above
 
+⚠️ For version 0.11 and above, check [extension guide](https://gist.github.com/KageDesu/bdea485c9b2c9b967d4c4ce8284061a4)
+
 You can create and configurate spawn point that will be spawn enemies depends on own settings  
 
 By spawn point can be any Event (ABS enemies too)  
