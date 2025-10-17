@@ -143,7 +143,7 @@ This will use `img/pictures/MyCustomEffect.png` as the overlay animation.
 
 ## ABS State Parameters
 
-You can define custom ABS parameters in the **Note** section for enhanced state behavior. All parameters must be placed between `<ABS>` and `</ABS>` tags.
+You can define custom ABS parameters in the **Note** section for enhanced state behavior. Parameters without <> must be placed between `<ABS>` and `</ABS>` tags.
 
 ### Parameter Types
 ```javascript
@@ -157,11 +157,11 @@ You can define custom ABS parameters in the **Note** section for enhanced state 
 
 | Parameter | Type | Description | Example | Default |
 |-----------|------|-------------|---------|---------|
-| `<onStart:A>` | Script Action | Executes when state is applied | `<onStart:se_Bell1,an_50>` | - |
-| `<onEnd:A>` | Script Action | Executes when state is removed | `<onEnd:ef_shake_5>` | - |
-| `<onTick:A>` | Script Action | Executes every second while active | `<onTick:an_75>` | - |
-| `<activeSkill:X,X,X>` | Numbers | Auto-cast skill during state | `<activeSkill:25,2,3>` | - |
-| `<speedMod:X>` | Float | Modifies movement speed | `<speedMod:0.5>` | - |
+| `onStart:A` | Script Action | Executes when state is applied | `<onStart:se_Bell1,an_50>` | - |
+| `onEnd:A` | Script Action | Executes when state is removed | `<onEnd:ef_shake_5>` | - |
+| `onTick:A` | Script Action | Executes every second while active | `<onTick:an_75>` | - |
+| `activeSkill:X,X,X` | Skill ID, Rate, Radius (0 - self) | Auto-cast skill during state | `<activeSkill:25,2,3>` | - |
+| `speedMod:X` | Float | Modifies movement speed | `<speedMod:0.5>` | - |
 | `<svOverlay:S>` | String | Custom overlay image name | `<svOverlay:PoisonEffect>` | - |
 
 ### Parameter Details
@@ -171,9 +171,9 @@ Use [ABS Script Actions (SActions)](https://github.com/KageDesu/Alpha-ABS-Z/wiki
 
 ```javascript
 <ABS>
-<onStart:se_StateApply,ba_1>     // Play sound + show balloon when applied
-<onTick:an_68>                   // Show damage animation every second  
-<onEnd:ef_shatter_4_4,sw_10_true> // Shatter effect + activate switch when removed
+onStart:se_StateApply,ba_1     // Play sound + show balloon when applied
+onTick:an_68                   // Show damage animation every second  
+onEnd:ef_shatter_4_4,sw_10_true // Shatter effect + activate switch when removed
 </ABS>
 ```
 
@@ -189,49 +189,49 @@ Automatically executes a skill on targets while the state is active:
 
 **Examples**:
 ```javascript
-<activeSkill:45,1,0>    // Cast skill 45 on self every 1 second
-<activeSkill:78,3,2>    // Cast skill 78 on targets within 2 tiles every 3 seconds  
-<activeSkill:12,0.5,1>  // Cast skill 12 on nearby targets twice per second
+activeSkill:45,1,0    // Cast skill 45 on self every 1 second
+activeSkill:78,3,2    // Cast skill 78 on targets within 2 tiles every 3 seconds  
+activeSkill:12,0.5,1  // Cast skill 12 on nearby targets twice per second
 ```
 
 #### Speed Modification (`speedMod`)
 Multiplies character movement speed by the specified value:
 
 ```javascript
-<speedMod:0.5>   // Slow down by 50% (half speed)
-<speedMod:1.2>   // Speed up by 20% (1.2x speed)  
-<speedMod:0.1>   // Nearly immobilized (very slow)
-<speedMod:2.0>   // Double speed
+speedMod:0.5   // Slow down by 50% (half speed)
+speedMod:1.2   // Speed up by 20% (1.2x speed)  
+speedMod:0.1   // Nearly immobilized (very slow)
+speedMod:2.0   // Double speed
 ```
 
 ### Example State Configurations
 
 #### Poison State (DOT - Damage Over Time)
 ```javascript
-<ABS>
-<onStart:se_Poison>
-<activeSkill:89,2,0>    // Cast poison damage skill every 2 seconds on self
 <svOverlay:PoisonBubbles>
-<speedMod:0.8>          // Slightly slower movement
+<ABS>
+onStart:se_Poison
+activeSkill:89,2,0    // Cast poison damage skill every 2 seconds on self
+speedMod:0.8         // Slightly slower movement
 </ABS>
 ```
 
 #### Haste/Speed Boost State  
 ```javascript
 <ABS>
-<onStart:an_speed_boost,se_SpeedUp>
-<speedMod:1.5>          // 50% faster movement
-<onTick:an_75>          // Show speed effect animation every second
-<onEnd:se_SpeedDown>
+onStart:an_speed_boost,se_SpeedUp
+speedMod:1.5          // 50% faster movement
+onTick:an_75          // Show speed effect animation every second
+onEnd:se_SpeedDown
 </ABS>
 ```
 
 #### Regeneration State
 ```javascript
 <ABS>
-<onStart:ba_4>          // Show heal balloon
-<activeSkill:91,3,0>    // Cast heal skill every 3 seconds  
-<onTick:an_heal_sparkle>
+onStart:ba_4          // Show heal balloon
+activeSkill:91,3,0    // Cast heal skill every 3 seconds  
+onTick:an_heal_sparkle
 </ABS>
 ```
 
