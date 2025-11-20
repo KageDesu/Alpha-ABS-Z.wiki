@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.9.4 and above
+⚠️ Information actual for version 0.11.2 and above
 
 If you don't know how create ABS skill - read [this](https://github.com/KageDesu/Alpha-ABS-Z/wiki/ABS-Skills) first  
 
@@ -18,7 +18,7 @@ If you don't know how create ABS skill - read [this](https://github.com/KageDesu
 
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `radius:E` | skill effect zone radius in map cells. _Minimum value is 1._ | map cells count | 1
+| `radius:E` | skill effect zone radius in map cells. _Minimum value is 1._ After version 0.10 values can be decimal, like 0.25 | map cells count | 1
 | `range:E` | max distance for skill, 0 - effect on self, 1 - effect on facing target (for melee) | map cells count | 1
 | `direction:X` | 0 - facing direction, 1 - point position (mouse click position), 2 - point direction (mouse click direction) | can be three values: 0, 1, 2 | 0
 | `speed:E` | effect apply speed (fly to target speed), 0 - skill will be applied instantly, more 0 - for skill will be created projectile on map (vector) | fly speed value, more - faster | 0
@@ -111,6 +111,38 @@ Examples for `multiProjectile`:
 | `extraAnimationOY:X` | Extra animation offset by Y | in pixels | 0
 | `extraAnimationSE:S` | Extra animtion sound effect | SE filename | -
 | `keepOutScreen:Z` | If 1 - projectile will continue fly when out of screen | - | 0
+| `extraHurtbox:T,DX,DY,W(R),H` | Extra collider to the skill effect area. T can be `c` or `b` | - | 0
+
+#### Extra Hurboxes
+
+You can add up to 4 extra hurtboxes per skill (`extraHurtbox2`, `extraHurtbox3`, `extraHurtbox4`)
+
+Example:
+```plaintext
+extraHurtbox:c,-2,-2,1  (circle, with radius 1 and offset X = -2, Y = -2)
+extraHurtbox2:b,0,0,2,2 (box, 2x2)
+extraHurtbox3:b,3,3,2,2 (box, 2x2 and offset X = 3, Y = 3)
+```
+Skill example:
+```plaintext
+<ABS>
+radius:2
+range:0
+direction:0
+noContact:1
+speed:0
+reloadTime:4
+hideOutsideABS:1
+animationOnMap:1
+impulse:1
+extraHurtbox:c,-2,-2,1
+extraHurtbox2:c,2,-2,1
+extraHurtbox3:c,-2,2,1
+extraHurtbox4:c,2,2,1
+</ABS>
+```
+![skill_colliders_extra](https://github.com/user-attachments/assets/9c999181-8a44-44ac-8e84-5185f9e37092)
+
 
 
 #### Projectile skill and Extra animations image filename rule
