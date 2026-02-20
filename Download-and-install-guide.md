@@ -1,5 +1,7 @@
 ⚠️ This guide relative to Alpha ABS Z Patreon private build  
 
+[Video Guide](https://youtu.be/R5Vf8r0Cg6Y)
+
 ### Download plugin  
 
 
