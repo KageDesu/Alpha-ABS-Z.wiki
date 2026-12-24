@@ -1,5 +1,13 @@
 ![](https://github.com/KageDesu/TestRepo/blob/master/TitleABS_Z_Documentation.png)
 
+# New documenation site (2027)
+
+[Documenation site](https://kdworkshop.net/docs/aabsz/index.html)
+
+---
+
+# Old documentation (2025-2026)
+
 ## Welcome
 
 What is this plugin and what can it do? -> Read [F.A.Q](https://github.com/KageDesu/Alpha-ABS-Z/wiki/F.A.Q.)
